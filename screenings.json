@@ -1,51 +1,7 @@
 {
-  "generated_at": "2026-11-27T18:41:37.376451+00:00",
+  "generated_at": "2026-11-28T17:21:54.590801+00:00",
   "screenings": [
     {
-      "starts_on": "2026-11-28",
-      "starts_at": "10:45",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "トロフィー",
-      "feature_title": "名画座2本立て",
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13640-0&date=20261128&early=0&start=1045",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364000.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "12:45",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "Riceboyライスボーイ",
-      "feature_title": "名画座2本立て",
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?date=20261128&title=13639-0&start=1245&early=0",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1363900.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "15:00",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "トロフィー",
-      "feature_title": "名画座2本立て",
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?early=0&start=1500&title=13640-0&date=20261128",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364000.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "17:00",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "Riceboyライスボーイ",
-      "feature_title": "名画座2本立て",
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13639-0&date=20261128&early=0&start=1700",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1363900.html"
-    },
-    {
       "starts_on": "2026-11-29",
       "starts_at": "10:45",
       "theater_slug": "cineka-omori",
@@ -53,7 +9,7 @@
       "movie_title": "トロフィー",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13640-0&date=20261129&early=0&start=1045",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?start=1045&early=0&date=20261129&title=13640-0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364000.html"
     },
     {
@@ -64,7 +20,7 @@
       "movie_title": "Riceboyライスボーイ",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?date=20261129&title=13639-0&start=1245&early=0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13639-0&date=20261129&early=0&start=1245",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1363900.html"
     },
     {
@@ -75,7 +31,7 @@
       "movie_title": "トロフィー",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13640-0&date=20261129&early=0&start=1500",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?start=1500&early=0&date=20261129&title=13640-0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364000.html"
     },
     {
@@ -86,7 +42,7 @@
       "movie_title": "Riceboyライスボーイ",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?date=20261129&title=13639-0&start=1700&early=0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?early=0&start=1700&title=13639-0&date=20261129",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1363900.html"
     },
     {
@@ -97,7 +53,7 @@
       "movie_title": "トロフィー",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?early=0&start=1045&title=13640-0&date=20261130",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?date=20261130&title=13640-0&start=1045&early=0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364000.html"
     },
     {
@@ -108,7 +64,7 @@
       "movie_title": "Riceboyライスボーイ",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?early=0&start=1245&title=13639-0&date=20261130",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13639-0&date=20261130&early=0&start=1245",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1363900.html"
     },
     {
@@ -119,7 +75,7 @@
       "movie_title": "トロフィー",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13640-0&date=20261130&early=0&start=1500",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?early=0&start=1500&title=13640-0&date=20261130",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364000.html"
     },
     {
@@ -130,7 +86,7 @@
       "movie_title": "Riceboyライスボーイ",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13639-0&date=20261130&early=0&start=1700",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?start=1700&early=0&date=20261130&title=13639-0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1363900.html"
     },
     {
@@ -141,7 +97,7 @@
       "movie_title": "トロフィー",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?date=20261201&title=13640-1&start=1045&early=0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364000.html"
     },
     {
@@ -152,7 +108,7 @@
       "movie_title": "Riceboy",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?start=1245&early=0&date=20261201&title=13639-1",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1363900.html"
     },
     {
@@ -163,7 +119,7 @@
       "movie_title": "トロフィー",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13640-1&date=20261201&early=0&start=1500",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364000.html"
     },
     {
@@ -174,7 +130,7 @@
       "movie_title": "Riceboy",
       "feature_title": "名画座2本立て",
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13639-1&date=20261201&early=0&start=1700",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1363900.html"
     },
     {
@@ -266,7 +222,7 @@
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1363900.html"
     },
     {
-      "starts_on": "2026-11-28",
+      "starts_on": "2026-11-29",
       "starts_at": "10:20",
       "theater_slug": "le-cinema-shibuya-miyashita",
       "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
@@ -277,7 +233,7 @@
       "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
-      "starts_on": "2026-11-28",
+      "starts_on": "2026-11-29",
       "starts_at": "11:20",
       "theater_slug": "le-cinema-shibuya-miyashita",
       "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
@@ -288,468 +244,6 @@
       "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
-      "starts_on": "2026-11-28",
-      "starts_at": "13:10",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "ターナー、光に愛を求めて",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "14:00",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "16:10",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "少しの愛だけでも＜ライナー・ヴェルナー・ファスビンダー ラブ＆デスペア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "16:50",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "18:40",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "デスペア 光明への旅＜ライナー・ヴェルナー・ファスビンダー ラブ＆デスペア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "19:10",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "あ、春 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "09:30",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "踊る大捜査線 N.E.W.メトロポリスを駆け抜けろ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?title=13470-0&date=20261128&early=0&start=0930",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1347000.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "10:15",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "【IMW26冬】霊の還るところ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?date=20261128&title=13724-0&start=1015&early=0",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1372400.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "12:10",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "ゴジラ－0.0",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?date=20261128&title=13401-0&start=1210&early=0",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "12:35",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "映画ちいかわ 人魚の島のひみつ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13275-0&date=20261128&early=0&start=1235",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1327500.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "14:40",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "南極料理人 4Kリマスター",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13479-0&date=20261128&early=0&start=1440",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1347900.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "14:50",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "ゴジラ－0.0",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?early=0&start=1450&title=13401-0&date=20261128",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "17:15",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "【JJR2026】パターソン",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13650-0&date=20261128&early=0&start=1715",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1365000.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "17:30",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "ゴジラ－0.0",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?date=20261128&title=13401-0&start=1730&early=0",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "19:20",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "ジーンシアタースタジアム 2nd STAGE",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?early=0&start=1920&title=13617-0&date=20261128",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1361700.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "19:35",
-      "theater_slug": "cineka-omori",
-      "theater_name": "キネカ大森",
-      "movie_title": "【JJR2026】コーヒー＆シガレッツ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?start=1935&early=0&date=20261128&title=13701-0",
-      "source_url": "https://www.ttcg.jp/cineka_omori/movie/1370100.html"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "10:45",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "プリズン・サークル PRISON CIRCLE 〈1週間限定再上映〉",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9997/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "11:00",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "スリープ・ノー・モア 不眠工場",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10028/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "13:00",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "NAZA ナザ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9927/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "13:20",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "カンダハール KANDAHAR",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10035/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "14:45",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "プーチンの愛国教室 Mr.Nobody Against Putin",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9731/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "15:05",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "日本前衛派の開拓者 JAPANESE AVANT-GARDE PIONEERS",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9956/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "16:40",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "NAZA ナザ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9927/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "17:10",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "アマゾン、精霊が宿る川",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9988/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "18:30",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "NAZA ナザ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9927/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "18:45",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "スリープ・ノー・モア 不眠工場",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10028/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "20:15",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "日本前衛派の開拓者 JAPANESE AVANT-GARDE PIONEERS",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9956/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "20:40",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "スリープ・ノー・モア 不眠工場",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10028/"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "10:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "さよなら、私のロシア",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001010"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "10:15",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "魂のきせき",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001009"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "12:05",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "アニカの伝言",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001022"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "12:20",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "巡る世界、巡る言葉",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001021"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "14:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "アニカの伝言",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001022"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "14:55",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "さよなら、私のロシア",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001010"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "16:20",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "京都ALS患者嘱託殺人事件",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001011"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "16:50",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "アニカの伝言",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001022"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "18:20",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "巡る世界、巡る言葉",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001021"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "18:45",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "さよなら、私のロシア",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001010"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "20:35",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "愛し合ってるかい？ 忌野清志郎が教えてくれた",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=000984"
-    },
-    {
-      "starts_on": "2026-11-28",
-      "starts_at": "20:50",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "京都ALS患者嘱託殺人事件",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001011"
-    },
-    {
-      "starts_on": "2026-11-29",
-      "starts_at": "10:20",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "ムクドリと人生とレモンパスタ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261129"
-    },
-    {
-      "starts_on": "2026-11-29",
-      "starts_at": "11:20",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "Blue Heron／ブルーヘロン",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261129"
-    },
-    {
       "starts_on": "2026-11-29",
       "starts_at": "13:10",
       "theater_slug": "le-cinema-shibuya-miyashita",
@@ -758,7 +252,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261129"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-11-29",
@@ -769,7 +263,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261129"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-11-29",
@@ -780,7 +274,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261129"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-11-29",
@@ -791,7 +285,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261129"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-11-29",
@@ -802,7 +296,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261129"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-11-29",
@@ -813,7 +307,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261129"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-11-29",
@@ -823,7 +317,7 @@
       "movie_title": "踊る大捜査線 N.E.W.メトロポリスを駆け抜けろ",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?date=20261129&title=13470-0&start=0930&early=0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?start=0930&early=0&date=20261129&title=13470-0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1347000.html"
     },
     {
@@ -845,7 +339,7 @@
       "movie_title": "ゴジラ－0.0",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?early=0&start=1210&title=13401-0&date=20261129",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?title=13401-0&date=20261129&early=0&start=1210",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
     },
     {
@@ -856,7 +350,7 @@
       "movie_title": "南極料理人 4Kリマスター",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13479-0&date=20261129&early=0&start=1305",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?start=1305&early=0&date=20261129&title=13479-0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1347900.html"
     },
     {
@@ -867,7 +361,7 @@
       "movie_title": "映画ちいかわ 人魚の島のひみつ",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?date=20261129&title=13275-0&start=1450&early=0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?start=1450&early=0&date=20261129&title=13275-0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1327500.html"
     },
     {
@@ -878,7 +372,7 @@
       "movie_title": "【JJR2026】ストレンジャー・ザン・パラダ",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?start=1530&early=0&date=20261129&title=13646-0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?date=20261129&title=13646-0&start=1530&early=0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364600.html"
     },
     {
@@ -900,7 +394,7 @@
       "movie_title": "【JJR2026】パターソン",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?start=1720&early=0&date=20261129&title=13650-0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13650-0&date=20261129&early=0&start=1720",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1365000.html"
     },
     {
@@ -911,7 +405,7 @@
       "movie_title": "ジーンシアタースタジアム 2nd STAGE",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?early=0&start=1920&title=13617-0&date=20261129",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?start=1920&early=0&date=20261129&title=13617-0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1361700.html"
     },
     {
@@ -922,7 +416,7 @@
       "movie_title": "ゴジラ－0.0",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?title=13401-0&date=20261129&early=0&start=1930",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?date=20261129&title=13401-0&start=1930&early=0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
     },
     {
@@ -1307,7 +801,7 @@
       "movie_title": "南極料理人 4Kリマスター",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13479-0&date=20261130&early=0&start=1035",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?early=0&start=1035&title=13479-0&date=20261130",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1347900.html"
     },
     {
@@ -1318,7 +812,7 @@
       "movie_title": "ゴジラ－0.0",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?early=0&start=1210&title=13401-0&date=20261130",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?title=13401-0&date=20261130&early=0&start=1210",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
     },
     {
@@ -1329,7 +823,7 @@
       "movie_title": "【IMW26冬】'96",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?start=1300&early=0&date=20261130&title=13725-0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13725-0&date=20261130&early=0&start=1300",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1372500.html"
     },
     {
@@ -1340,7 +834,7 @@
       "movie_title": "ゴジラ－0.0",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?early=0&start=1445&title=13401-0&date=20261130",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?date=20261130&title=13401-0&start=1445&early=0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
     },
     {
@@ -1362,7 +856,7 @@
       "movie_title": "ゴジラ－0.0",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?early=0&start=1720&title=13401-0&date=20261130",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?date=20261130&title=13401-0&start=1720&early=0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
     },
     {
@@ -1384,7 +878,7 @@
       "movie_title": "ジーンシアタースタジアム 2nd STAGE",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?start=1920&early=0&date=20261130&title=13617-0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?date=20261130&title=13617-0&start=1920&early=0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1361700.html"
     },
     {
@@ -1395,7 +889,7 @@
       "movie_title": "南極料理人 4Kリマスター",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?start=1940&early=0&date=20261130&title=13479-0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13479-0&date=20261130&early=0&start=1940",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1347900.html"
     },
     {
@@ -1406,7 +900,7 @@
       "movie_title": "映画ちいかわ 人魚の島のひみつ",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?date=20261130&title=13275-0&start=1955&early=0",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?early=0&start=1955&title=13275-0&date=20261130",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1327500.html"
     },
     {
@@ -1675,13 +1169,101 @@
     },
     {
       "starts_on": "2026-12-01",
+      "starts_at": "10:20",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "ムクドリと人生とレモンパスタ",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261201"
+    },
+    {
+      "starts_on": "2026-12-01",
+      "starts_at": "11:20",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "Blue Heron／ブルーヘロン",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261201"
+    },
+    {
+      "starts_on": "2026-12-01",
+      "starts_at": "13:10",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "ターナー、光に愛を求めて",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261201"
+    },
+    {
+      "starts_on": "2026-12-01",
+      "starts_at": "14:00",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "あ、春 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261201"
+    },
+    {
+      "starts_on": "2026-12-01",
+      "starts_at": "16:10",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "少しの愛だけでも＜ライナー・ヴェルナー・ファスビンダー ラブ＆デスペア＞",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261201"
+    },
+    {
+      "starts_on": "2026-12-01",
+      "starts_at": "16:30",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261201"
+    },
+    {
+      "starts_on": "2026-12-01",
+      "starts_at": "18:40",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "デスペア 光明への旅＜ライナー・ヴェルナー・ファスビンダー ラブ＆デスペア＞",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261201"
+    },
+    {
+      "starts_on": "2026-12-01",
+      "starts_at": "19:20",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261201"
+    },
+    {
+      "starts_on": "2026-12-01",
       "starts_at": "09:30",
       "theater_slug": "cineka-omori",
       "theater_name": "キネカ大森",
       "movie_title": "踊る大走査線 N.E.W.メトロ",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?date=20261201&title=13470-2&start=0930&early=0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1347000.html"
     },
     {
@@ -1692,7 +1274,7 @@
       "movie_title": "南極料理人 4Kリマスター",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?date=20261201&title=13479-2&start=1010&early=0",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1347900.html"
     },
     {
@@ -1703,7 +1285,7 @@
       "movie_title": "ゴジラ-0.0",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?start=1210&early=0&date=20261201&title=13401-3",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
     },
     {
@@ -1714,7 +1296,7 @@
       "movie_title": "【IMW26冬】政党大会 陰謀のタイ",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?start=1235&early=0&date=20261201&title=13726-2",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1372600.html"
     },
     {
@@ -1725,7 +1307,7 @@
       "movie_title": "ゴジラ-0.0",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?early=0&start=1445&title=13401-3&date=20261201",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
     },
     {
@@ -1736,7 +1318,7 @@
       "movie_title": "【JJR2026】パターソン",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?start=1525&early=0&date=20261201&title=13650-2",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1365000.html"
     },
     {
@@ -1747,7 +1329,7 @@
       "movie_title": "ゴジラ-0.0",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?early=0&start=1720&title=13401-3&date=20261201",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1340100.html"
     },
     {
@@ -1758,7 +1340,7 @@
       "movie_title": "【JJR2026】ストレンジャー",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13646-2&date=20261201&early=0&start=1745",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1364600.html"
     },
     {
@@ -1769,7 +1351,7 @@
       "movie_title": "ジーンシアタースタジアム 2nd",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/2/select_seat_pre?title=13617-2&date=20261201&early=0&start=1920",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1361700.html"
     },
     {
@@ -1780,7 +1362,7 @@
       "movie_title": "南極料理人 4Kリマスター",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/1/select_seat_pre?title=13479-2&date=20261201&early=0&start=1935",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1347900.html"
     },
     {
@@ -1791,7 +1373,7 @@
       "movie_title": "映画ちいかわ 人魚の島のひみつ",
       "feature_title": null,
       "feature_url": null,
-      "ticket_url": "https://www.ttcg.jp/cineka_omori/#top-schedule",
+      "ticket_url": "https://ttcg-omori.cineticket.jp/theater/om/screen/3/select_seat_pre?early=0&start=1955&title=13275-3&date=20261201",
       "source_url": "https://www.ttcg.jp/cineka_omori/movie/1327500.html"
     },
     {
@@ -3227,7 +2809,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/dJVt8OJLIzwiOcpJJiwHg88xrdb.jpg",
       "detail_director_name": "イザベル・コイシェ",
       "director_biography": "Isabel Coixet Castillo (Catalan: [izəˈβɛl kuˈʃɛt]; born 9 April 1960; Sant Adrià del Besòs) is a Spanish filmmaker. She is one of the most prolific film directors of contemporary Spain, having directed twelve feature-length films since the beginning of her film career in 1988, in addition to documentary films, shorts, and commercials. Her films depart from the traditional national cinema of Spain, and help to “untangle films from their national context ... clearing the path for thinking about national film from different perspectives.” The recurring themes of “emotions, feelings, and existential conflict” coupled with her distinct visual style secure the “multifaceted (she directs, writes, produces, shoots, and acts)” filmmaker's status as a “Catalan auteur.”",
-      "director_known_for": "[\"パリ、ジュテーム (2006)\", \"死ぬまでにしたい10のこと (2003)\", \"エレジー (2008)\", \"Venezia 70: Future Reloaded (2013)\", \"マイ・ブックショップ (2017)\"]",
+      "director_known_for": "[\"パリ、ジュテーム (2006)\", \"Venezia 70: Future Reloaded (2013)\", \"エレジー (2008)\", \"マイ・ブックショップ (2017)\", \"あなたになら言える秘密のこと (2005)\"]",
       "director_source_url": "https://www.themoviedb.org/person/90"
     },
     {
@@ -3242,7 +2824,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/paHhnxAaquGELtqtzdYQfR281Kb.jpg",
       "detail_director_name": "Sophy Romvari",
       "director_biography": "Sophy Romvari (born October 20, 1990) is a Canadian film director, writer, and actress.  After attracting considerable attention online for her short film work, particularly the award-winning Still Processing (2020), Romvari won widespread critical acclaim and numerous accolades for her feature-length film debut Blue Heron (2025). A collection of Romvari's short films, including Still Processing, was released by The Criterion Collection on their streaming platform in 2022.",
-      "director_known_for": "[\"The Eyeslicer: Halloween Special (2018)\", \"Grandma's House (2018)\", \"Some Kind of Connection (2020)\", \"It's What Each Person Needs (2022)\", \"From Freedom To Freedom (2020)\"]",
+      "director_known_for": "[\"The Eyeslicer: Halloween Special (2018)\", \"Some Kind of Connection (2020)\", \"From Freedom To Freedom (2020)\", \"It's What Each Person Needs (2022)\", \"It's Him (2017)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1703613"
     },
     {
@@ -3257,8 +2839,23 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/rnVhl1PFSOoW5c6UhZJZt5TV98p.jpg",
       "detail_director_name": "Mike Leigh",
       "director_biography": "Mike Leigh (born 20 February 1943) is a retired British writer and director of film and theatre. He studied theatre at the Royal Academy of Dramatic Art, and studied further at the Camberwell School of Art and the Central School of Art and Design. He began as a theatre director and playwright in the mid 1960s. In the 1970s and 1980s his career moved between work for the theatre and making films for BBC Television, many of which were characterized by a gritty \"kitchen sink realism\" style. His well-known films include Life is Sweet (1990), the comedy-drama Career Girls (1997), the Gilbert and Sullivan biopic Topsy Turvy (1999), and the bleak working-class drama All or Nothing (2002). His most notable works are arguably Naked (1993) for which he won the Best Director Award at Cannes, the BAFTA-winning (and Oscar-nominated) Palme d'Or winner Secrets & Lies (1996) and Golden Lion winner Vera Drake (2004).\n\nHis films and stage plays, according to the critic Michael Coveney, \"comprise a distinctive, homogenous body of work which stands comparison with anyone's in the British theatre and cinema over the same period.\"  Coveney further noted Leigh's role in helping to create stars – Liz Smith in Hard Labour, Alison Steadman in Abigail's Party, Brenda Blethyn in Grown-Ups, Antony Sher in Goose-Pimples, Gary Oldman and Tim Roth in Meantime, Jane Horrocks in Life is Sweet, David Thewlis in Naked – and remarked that the list of actors who have worked with him over the years – including Sheila Kelley, Paul Jesson, Phil Daniels, Lindsay Duncan, Lesley Sharp, Kathy Burke, Stephen Rea, Eric Richard, Julie Walters – \"comprises an impressive, almost representative, nucleus of outstanding British acting talent.\"  Ian Buruma, writing in the New York Review of Books in January 1994, noted: \"It is hard to get on a London bus or listen to the people at the next table in a cafeteria without thinking of Mike Leigh. Like other wholly original artists, he has staked out his own territory. Leigh's London is as distinctive as Fellini's Rome or Ozu's Tokyo.\"\n\nDescription above from the Wikipedia article Mike Leigh, licensed under CC-BY-SA, full list of contributors on Wikipedia.",
-      "director_known_for": "[\"ネイキッド (1993)\", \"秘密と嘘 (1996)\", \"ハッピー・ゴー・ラッキー (2008)\", \"Tender Loving Care (2026)\", \"家族の庭 (2010)\"]",
+      "director_known_for": "[\"ネイキッド (1993)\", \"Tender Loving Care (2026)\", \"ハード・トゥルース　母の日に願うこと (2024)\", \"ハッピー・ゴー・ラッキー (2008)\", \"秘密と嘘 (1996)\"]",
       "director_source_url": "https://www.themoviedb.org/person/65452"
+    },
+    {
+      "movie_title": "あ、春 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "title_original": null,
+      "release_year": null,
+      "runtime_minutes": null,
+      "countries": null,
+      "synopsis": null,
+      "theater_synopsis": null,
+      "director_name": null,
+      "poster_url": null,
+      "detail_director_name": null,
+      "director_biography": null,
+      "director_known_for": null,
+      "director_source_url": null
     },
     {
       "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
@@ -3306,21 +2903,6 @@
       "director_source_url": null
     },
     {
-      "movie_title": "あ、春 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "title_original": null,
-      "release_year": null,
-      "runtime_minutes": null,
-      "countries": null,
-      "synopsis": null,
-      "theater_synopsis": null,
-      "director_name": null,
-      "poster_url": null,
-      "detail_director_name": null,
-      "director_biography": null,
-      "director_known_for": null,
-      "director_source_url": null
-    },
-    {
       "movie_title": "デスペア 光明への旅＜ライナー・ヴェルナー・ファスビンダー ラブ＆デスペア＞",
       "title_original": null,
       "release_year": null,
@@ -3347,7 +2929,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/zxpus1lIDG7wqAuzsD0zgM6mXwM.jpg",
       "detail_director_name": "本広克行",
       "director_biography": "the Japan of the film director , TV drama and theater of the director . Born in Marugame City , Kagawa Prefecture. From 2013, he belongs to Production IG Planning Department.\n\nIn 1992, Fuji TV , a joint TV late-night drama \"of production bad directorial debut in\" [1] . Later, in the same series of omnibus drama “The World's Strange Stories ”, he directed “Let's End”. In 1996, she made her film director debut on July 7th, Sunny . \" There is no money! Directing team of as one of the\" Yuji Oda acquainted, \"by the recommendation of Oda Bayside Shakedown has been appointed as chief director of\". He directed the movie version series of this drama and won the 22nd and 27th Japan Academy Award for Excellent Director. He holds the first place in the performance of live-action Japanese paintings in the second series .\n\nStudio Ghibli (named Studio Casino ) participated in the production of “ Satrare TRIBUTE to a SAD GENIUS ” .\n\nIn April 2011, he became a visiting professor at Shikoku Gakuin University “Body Expression and Performing Arts Management Major” (abbreviation: “Drama Course”). In October 2012, he made his debut as director of the animated film “ PSYCHO-PASS ”. Since 2013, he has been the director of the film festival “ Sanuki Film Festival ” in his hometown Kagawa Prefecture .",
-      "director_known_for": "[\"劇場版 PSYCHO-PASS サイコパス (2015)\", \"亜人 (2017)\", \"ブレイブ -群青戦記- (2021)\", \"フリクリ プログレ (2018)\", \"サマータイムマシン・ブルース (2005)\"]",
+      "director_known_for": "[\"劇場版 PSYCHO-PASS サイコパス (2015)\", \"亜人 (2017)\", \"フリクリ プログレ (2018)\", \"少林少女 (2008)\", \"踊る大捜査線 THE MOVIE (1998)\"]",
       "director_source_url": "https://www.themoviedb.org/person/88784"
     },
     {
@@ -3366,7 +2948,7 @@
       "director_source_url": null
     },
     {
-      "movie_title": "【IMW26冬】霊の還るところ",
+      "movie_title": "【IMW26冬】政党大会 陰謀のタイムループ",
       "title_original": null,
       "release_year": null,
       "runtime_minutes": null,
@@ -3407,23 +2989,8 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
       "detail_director_name": "山崎貴",
       "director_biography": "長野県松本市出身。「スター・ウォーズ」や「未知との遭遇」に強く影響され、特撮の道を志す。阿佐ヶ谷美術専門学校卒業後、アニメーションやVFXを得意とする映像制作会社の白組に入社し、「大病人」（93）、「静かな生活」（95）でデジタル合成などを担当。00年「ジュブナイル」で監督デビューし、続く「Returner」（02）でもVFX満載の映像で注目を浴びる。\n\n「ALWAYS 三丁目の夕日」（05）ではCGを駆使して昭和の町並みを見事に再現。同作は日本アカデミー賞で作品賞、監督賞を含む16部門を制覇し、続編「ALWAYS 続・三丁目の夕日」（07）、「ALWAYS 三丁目の夕日’64」（12）も大ヒットを収めた。そのほか「永遠の0」（13）、「寄生獣」2部作（14、15）、「アルキメデスの大戦」（19）など話題作、ヒット作を数多く発表。\n\n「ゴジラ」生誕70周年記念作品となった「ゴジラ－1.0」（23）は、日本はもとよりアメリカでも歴代邦画実写作品の興行収入1位となるヒットを記録し、邦画初のアカデミー視覚効果賞を受賞するという快挙も成し遂げた。ほとんどの監督作品で脚本とVFXを兼任しており、「ゴジラ－1.0」のアカデミー視覚効果賞も自ら受賞。監督として同賞を受賞したのは「2001年宇宙の旅」のスタンリー・キューブリック以来2人目となった。\n\n実写映画のほか、「STAND BY ME ドラえもん」（14）、「ルパン三世 THE FIRST」「ドラゴンクエスト　ユア・ストーリー」（ともに19）など3DCGアニメも手がける。",
-      "director_known_for": "[\"ゴジラ-1.0 (2023)\", \"STAND BY ME ドラえもん (2014)\", \"STAND BY ME ドラえもん2 (2020)\", \"永遠の0 (2013)\", \"寄生獣 (2014)\"]",
+      "director_known_for": "[\"ゴジラ-1.0 (2023)\", \"STAND BY ME ドラえもん (2014)\", \"ルパン三世 THE FIRST (2019)\", \"STAND BY ME ドラえもん2 (2020)\", \"寄生獣 完結編 (2015)\"]",
       "director_source_url": "https://www.themoviedb.org/person/43652"
-    },
-    {
-      "movie_title": "映画ちいかわ 人魚の島のひみつ",
-      "title_original": "映画ちいかわ 人魚の島のひみつ",
-      "release_year": 2026,
-      "runtime_minutes": 99,
-      "countries": "Japan",
-      "synopsis": "ある日、ちいかわとハチワレが広場でくつろいでいると、突如として顔にチラシを貼り付けたうさぎがやって来る。ハチワレがそのチラシを確認すると、それは「特別な島へご招待」と書かれた招待状であった。  「島でのカンタンな討伐で100倍の報酬をもらおう」「限定島ラーメンに限定スイーツ、甘いもの辛いもの全部実質無料」といった言葉に釣られ、島合宿に行くことを決めたちいかわたち。チラシの内容を怪しがるラッコとともに乗船し、島に上陸したちいかわ一同を待ち受けていたものとは…!?",
-      "theater_synopsis": null,
-      "director_name": "及川啓",
-      "poster_url": "https://image.tmdb.org/t/p/w500/e8CPLRiIMes9RGxaW5GnGP2XPDg.jpg",
-      "detail_director_name": "及川啓",
-      "director_biography": "日本のアニメーション監督、演出家、アニメーター。",
-      "director_known_for": "[\"ゼノンザード THE ANIMATION 0話 (2019)\"]",
-      "director_source_url": "https://www.themoviedb.org/person/1996780"
     },
     {
       "movie_title": "Riceboyライスボーイ",
@@ -3441,7 +3008,22 @@
       "director_source_url": "https://www.themoviedb.org/person/1085618"
     },
     {
-      "movie_title": "【JJR2026】コーヒー＆シガレッツ",
+      "movie_title": "映画ちいかわ 人魚の島のひみつ",
+      "title_original": "映画ちいかわ 人魚の島のひみつ",
+      "release_year": 2026,
+      "runtime_minutes": 99,
+      "countries": "Japan",
+      "synopsis": "ある日、ちいかわとハチワレが広場でくつろいでいると、突如として顔にチラシを貼り付けたうさぎがやって来る。ハチワレがそのチラシを確認すると、それは「特別な島へご招待」と書かれた招待状であった。  「島でのカンタンな討伐で100倍の報酬をもらおう」「限定島ラーメンに限定スイーツ、甘いもの辛いもの全部実質無料」といった言葉に釣られ、島合宿に行くことを決めたちいかわたち。チラシの内容を怪しがるラッコとともに乗船し、島に上陸したちいかわ一同を待ち受けていたものとは…!?",
+      "theater_synopsis": null,
+      "director_name": "及川啓",
+      "poster_url": "https://image.tmdb.org/t/p/w500/e8CPLRiIMes9RGxaW5GnGP2XPDg.jpg",
+      "detail_director_name": "及川啓",
+      "director_biography": "日本のアニメーション監督、演出家、アニメーター。",
+      "director_known_for": "[\"ゼノンザード THE ANIMATION 0話 (2019)\"]",
+      "director_source_url": "https://www.themoviedb.org/person/1996780"
+    },
+    {
+      "movie_title": "【JJR2026】ストレンジャー・ザン・パラダ",
       "title_original": null,
       "release_year": null,
       "runtime_minutes": null,
@@ -3512,7 +3094,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/fiapXpPfhW3Uqjj0jMIVtaAdGRc.jpg",
       "detail_director_name": "Edwin",
       "director_biography": "Edwin (born April 24, 1978) is an Indonesian film director, screenwriter, editor, and producer who has received various international awards.\n\nHe began his career by making short films, one of which was \"Kara, Anak Sebatang Pohon\" (2005). The film became the first Indonesian short to be selected for the Directors' Fortnight at the 2005 Cannes Film Festival. His feature film debut, \"Blind Pig Who Wants to Fly\" (2008), received critical acclaim and won several awards at international festivals. The film explores the issue of discrimination against the Chinese-Indonesian community with a unique and symbolic approach.\n\nIn 2012, his film \"Postcards from the Zoo\" competed in the main competition at the Berlin International Film Festival (Berlinale), one of the world's three major and oldest film festivals. Edwin is also known for \"Posesif\" (2017), a teenage drama highlighting toxic relationships. This film won him the Best Director award at the 2017 Indonesian Film Festival (FFI).\n\nHis greatest achievement came with \"Vengeance Is Mine, All Others Pay Cash\" (2021), an adaptation of Eka Kurniawan’s novel. The film won the Golden Leopard at the 2021 Locarno International Film Festival, making Edwin the first Indonesian director to receive this prestigious award. Additionally, Edwin is an active director at Palari Films, continuously contributing to Indonesian cinema with innovative and bold works.",
-      "director_known_for": "[\"Seperti Dendam, Rindu Harus Dibayar Tuntas (2021)\", \"やがて、霞立ち込めて (2024)\", \"Aruna & Lidahnya (2018)\", \"ひとりじめ (2017)\", \"アジア三面鏡2018 Journey (2018)\"]",
+      "director_known_for": "[\"Seperti Dendam, Rindu Harus Dibayar Tuntas (2021)\", \"やがて、霞立ち込めて (2024)\", \"Aruna & Lidahnya (2018)\", \"ひとりじめ (2017)\", \"Babi buta yang ingin terbang (2008)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1290251"
     },
     {
@@ -3542,7 +3124,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/uTeYg3RPKlGYbyvEYKq5Ht5QGch.jpg",
       "detail_director_name": "محسن مخملباف",
       "director_biography": "From Wikipedia, the free encyclopedia.\n\nMohsen Makhmalbaf (Mohsen Mäxmälbaf, born May 29, 1957) is an Iranian film director, writer, editor, and producer. During 2007 he was the president of Asian Film Academy.\n\nMakhmalbaf's films have been widely presented in international film festivals in the past ten years. The multi-award-winning director, belongs to the new wave movement of Iranian cinema. Time magazine selected Makhmalbaf's 2001 film, Kandahar, as one of top 100 films of all time. In 2006, he was a member of the Jury at the Venice film festival.\n\nMakhmalbaf left Iran in 2005 shortly after the election of Mahmoud Ahmadinejad and now lives in Paris. As of June 12, 2009, and following the events of the 2009 Iranian presidential election, Mohsen Makhmalbaf has claimed that he has been appointed the official spokesman of Mir-Hossein Moussavi's campaign abroad.\n\nDescription above from the Wikipedia article Mohsen Makhmalbaf, licensed under CC-BY-SA, full list of contributors on Wikipedia.​",
-      "director_known_for": "[\"パンと植木鉢 (1997)\", \"سکس و فلسفه (2005)\", \"ギャべ (1996)\", \"سلام سینما (1995)\", \"サイレンス (1998)\"]",
+      "director_known_for": "[\"パンと植木鉢 (1997)\", \"سکس و فلسفه (2005)\", \"سلام سینما (1995)\", \"ギャべ (1996)\", \"لبخند بی پایان (2013)\"]",
       "director_source_url": "https://www.themoviedb.org/person/120226"
     },
     {
@@ -3557,7 +3139,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/vxvYpq92BRYlsJmSroswNoiDbnR.jpg",
       "detail_director_name": "David Borenstein",
       "director_biography": "David Borenstein is an American documentary filmmaker. Borenstein lives and works in Copenhagen.\n\nBorenstein began his career in radio broadcasting and directed his first feature film, Dream Empire, in 2016. He spent ten years in China working on the film, shooting documentaries about the fringes of Chinese society. For this work, he received several nominations and won the Golden Alexander for Best Documentary at the Thessaloniki International Film Festival. In 2025, he released the documentary Mr. Nobody Against Putin, which screened in the main competition at the Sundance Film Festival.",
-      "director_known_for": "[\"Inside the Daily Life of a Live Streaming Star in China (2021)\", \"Grosse fatigue sur le Net (2024)\", \"Love Factory: The Price of Being a Social Media Star (2021)\", \"Dream Empire (2016)\", \"Superbats (2022)\"]",
+      "director_known_for": "[\"Grosse fatigue sur le Net (2024)\", \"Love Factory: The Price of Being a Social Media Star (2021)\", \"Inside the Daily Life of a Live Streaming Star in China (2021)\", \"Dream Empire (2016)\", \"Inside China's Tech Boom (2023)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1387582"
     },
     {
@@ -3617,7 +3199,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/35LGDJy0WWukDqek4xGzFGfwOaV.jpg",
       "detail_director_name": "Shigeru Kobayashi",
       "director_biography": null,
-      "director_known_for": "[\"風の波紋 (2015)\", \"チョコラ！ (2009)\", \"こどものそら (2000)\", \"わたしの季節 (2005)\", \"ちょっと青空 (2001)\"]",
+      "director_known_for": "[\"チョコラ！ (2009)\", \"風の波紋 (2015)\", \"こどものそら (2000)\", \"わたしの季節 (2005)\", \"ちょっと青空 (2001)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1793071"
     },
     {
@@ -3632,7 +3214,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/vcOSYPea9ENWUIJIXO5nK5txeqx.jpg",
       "detail_director_name": "Iván Fund",
       "director_biography": "Iván Fund (1984) was born in San Cristóbal, Santa Fe, Argentina. He grew up in Crespo, Entre Ríos and in 2002, he moved to Buenos Aires to work as a director of photography. In 2005 he directed his first short film, \"Vals\", which was awarded a special mention by the Jury at the Mar del Plata International Film Festival. In 2006 he directed the short films \"Sirenas\" and \"El Baile\", and received, among other awards, the Georges Meliés Short Film Award, awarded by the Alliance Française. In 2007, he directed the short films \"Divergir\" and \"Un Punto Fijo\", as well as the short film \"Cicope\", which he directed in collaboration with Patricio Toscano and which was part of the BAFICI Official Selection. In 2008, he began collaborating with Santiago Loza. In 2009, his first feature film, \"La Risa\", was selected at the BAFICI.\n\nHis film \"The Lips\" won the Un Certain Regard Prize at the Cannes Film Festival in 2010 for Best Actress and in 2025 she directed \"The Message\", which was selected in competition at the 75th Berlin International Film Festival, where it won the Silver Bear.\n\nIn addition to directing his own projects, he is a producer, director of photography, editor and composer.",
-      "director_known_for": "[\"Piedra noche (2022)\", \"Me perdí hace una semana (2012)\", \"Los cuerpos del verano\", \"Vendrán lluvias suaves (2018)\", \"Hoy no tuve miedo (2011)\"]",
+      "director_known_for": "[\"Los cuerpos del verano\", \"Me perdí hace una semana (2012)\", \"Piedra noche (2022)\", \"Hoy no tuve miedo (2011)\", \"AB (2014)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1775501"
     },
     {
@@ -3681,37 +3263,22 @@
       "director_source_url": null
     },
     {
-      "movie_title": "【IMW26冬】政党大会 陰謀のタイムループ",
-      "title_original": null,
-      "release_year": null,
-      "runtime_minutes": null,
-      "countries": null,
-      "synopsis": null,
-      "theater_synopsis": null,
-      "director_name": null,
-      "poster_url": null,
-      "detail_director_name": null,
-      "director_biography": null,
-      "director_known_for": null,
-      "director_source_url": null
-    },
-    {
-      "movie_title": "【JJR2026】ストレンジャー・ザン・パラダ",
-      "title_original": null,
-      "release_year": null,
-      "runtime_minutes": null,
-      "countries": null,
-      "synopsis": null,
-      "theater_synopsis": null,
-      "director_name": null,
-      "poster_url": null,
-      "detail_director_name": null,
-      "director_biography": null,
-      "director_known_for": null,
-      "director_source_url": null
-    },
-    {
       "movie_title": "【IMW26冬】'96",
+      "title_original": null,
+      "release_year": null,
+      "runtime_minutes": null,
+      "countries": null,
+      "synopsis": null,
+      "theater_synopsis": null,
+      "director_name": null,
+      "poster_url": null,
+      "detail_director_name": null,
+      "director_biography": null,
+      "director_known_for": null,
+      "director_source_url": null
+    },
+    {
+      "movie_title": "【JJR2026】コーヒー＆シガレッツ",
       "title_original": null,
       "release_year": null,
       "runtime_minutes": null,
@@ -3767,7 +3334,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
       "detail_director_name": "山崎貴",
       "director_biography": "長野県松本市出身。「スター・ウォーズ」や「未知との遭遇」に強く影響され、特撮の道を志す。阿佐ヶ谷美術専門学校卒業後、アニメーションやVFXを得意とする映像制作会社の白組に入社し、「大病人」（93）、「静かな生活」（95）でデジタル合成などを担当。00年「ジュブナイル」で監督デビューし、続く「Returner」（02）でもVFX満載の映像で注目を浴びる。\n\n「ALWAYS 三丁目の夕日」（05）ではCGを駆使して昭和の町並みを見事に再現。同作は日本アカデミー賞で作品賞、監督賞を含む16部門を制覇し、続編「ALWAYS 続・三丁目の夕日」（07）、「ALWAYS 三丁目の夕日’64」（12）も大ヒットを収めた。そのほか「永遠の0」（13）、「寄生獣」2部作（14、15）、「アルキメデスの大戦」（19）など話題作、ヒット作を数多く発表。\n\n「ゴジラ」生誕70周年記念作品となった「ゴジラ－1.0」（23）は、日本はもとよりアメリカでも歴代邦画実写作品の興行収入1位となるヒットを記録し、邦画初のアカデミー視覚効果賞を受賞するという快挙も成し遂げた。ほとんどの監督作品で脚本とVFXを兼任しており、「ゴジラ－1.0」のアカデミー視覚効果賞も自ら受賞。監督として同賞を受賞したのは「2001年宇宙の旅」のスタンリー・キューブリック以来2人目となった。\n\n実写映画のほか、「STAND BY ME ドラえもん」（14）、「ルパン三世 THE FIRST」「ドラゴンクエスト　ユア・ストーリー」（ともに19）など3DCGアニメも手がける。",
-      "director_known_for": "[\"ゴジラ-1.0 (2023)\", \"STAND BY ME ドラえもん (2014)\", \"STAND BY ME ドラえもん2 (2020)\", \"永遠の0 (2013)\", \"寄生獣 (2014)\"]",
+      "director_known_for": "[\"ゴジラ-1.0 (2023)\", \"STAND BY ME ドラえもん (2014)\", \"ルパン三世 THE FIRST (2019)\", \"STAND BY ME ドラえもん2 (2020)\", \"寄生獣 完結編 (2015)\"]",
       "director_source_url": "https://www.themoviedb.org/person/43652"
     },
     {
@@ -3817,6 +3384,21 @@
     },
     {
       "movie_title": "ジーンシアタースタジアム 2nd",
+      "title_original": null,
+      "release_year": null,
+      "runtime_minutes": null,
+      "countries": null,
+      "synopsis": null,
+      "theater_synopsis": null,
+      "director_name": null,
+      "poster_url": null,
+      "detail_director_name": null,
+      "director_biography": null,
+      "director_known_for": null,
+      "director_source_url": null
+    },
+    {
+      "movie_title": "【IMW26冬】霊の還るところ",
       "title_original": null,
       "release_year": null,
       "runtime_minutes": null,
