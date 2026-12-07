@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-06T17:39:29.857740+00:00",
+  "generated_at": "2026-12-07T22:28:39.503618+00:00",
   "screenings": [
     {
-      "starts_on": "2026-12-07",
+      "starts_on": "2026-12-08",
       "starts_at": "10:20",
       "theater_slug": "le-cinema-shibuya-miyashita",
       "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "あ、春 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
       "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
-      "starts_on": "2026-12-07",
+      "starts_on": "2026-12-08",
       "starts_at": "10:50",
       "theater_slug": "le-cinema-shibuya-miyashita",
       "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
@@ -24,18 +24,18 @@
       "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
-      "starts_on": "2026-12-07",
+      "starts_on": "2026-12-08",
       "starts_at": "13:10",
       "theater_slug": "le-cinema-shibuya-miyashita",
       "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
       "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
-      "starts_on": "2026-12-07",
+      "starts_on": "2026-12-08",
       "starts_at": "13:45",
       "theater_slug": "le-cinema-shibuya-miyashita",
       "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
@@ -46,7 +46,7 @@
       "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
-      "starts_on": "2026-12-07",
+      "starts_on": "2026-12-08",
       "starts_at": "16:00",
       "theater_slug": "le-cinema-shibuya-miyashita",
       "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
@@ -57,7 +57,7 @@
       "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
-      "starts_on": "2026-12-07",
+      "starts_on": "2026-12-08",
       "starts_at": "16:40",
       "theater_slug": "le-cinema-shibuya-miyashita",
       "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
@@ -68,325 +68,6 @@
       "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
-      "starts_on": "2026-12-07",
-      "starts_at": "18:30",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "静かな友人",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "19:00",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "10:30",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "カンダハール KANDAHAR",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10035/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "11:00",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "コール＆レスポンス CALL & RESPONSE",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9816/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "12:15",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "NAZA ナザ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9927/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "13:55",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "プーチンの愛国教室 Mr.Nobody Against Putin",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9731/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "15:45",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "スリープ・ノー・モア 不眠工場",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10028/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "16:00",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "コール＆レスポンス CALL & RESPONSE",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9816/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "17:40",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "アマゾン、精霊が宿る川",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9988/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "19:15",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "NAZA ナザ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9927/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "20:25",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "日本前衛派の開拓者 JAPANESE AVANT-GARDE PIONEERS",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9956/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "20:50",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "スリープ・ノー・モア 不眠工場",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10028/"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "10:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "日芸映画祭2026『アメリカとは何だったのか』",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001026"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "10:10",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "魂のきせき",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001009"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "12:10",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "アニカの伝言",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001022"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "13:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "日芸映画祭2026『アメリカとは何だったのか』",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001026"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "14:05",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "さよなら、私のロシア",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001010"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "15:20",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "日芸映画祭2026『アメリカとは何だったのか』",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001026"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "16:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "アニカの伝言",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001022"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "17:20",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "日芸映画祭2026『アメリカとは何だったのか』",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001026"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "17:55",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "さよなら、私のロシア",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001010"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "19:50",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "京都ALS患者嘱託殺人事件",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001011"
-    },
-    {
-      "starts_on": "2026-12-07",
-      "starts_at": "21:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "巡る世界、巡る言葉",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001021"
-    },
-    {
-      "starts_on": "2026-12-08",
-      "starts_at": "10:20",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261208"
-    },
-    {
-      "starts_on": "2026-12-08",
-      "starts_at": "10:50",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "静かな友人",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261208"
-    },
-    {
-      "starts_on": "2026-12-08",
-      "starts_at": "13:10",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261208"
-    },
-    {
-      "starts_on": "2026-12-08",
-      "starts_at": "13:45",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "静かな友人",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261208"
-    },
-    {
-      "starts_on": "2026-12-08",
-      "starts_at": "16:00",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "落下の王国 4Kデジタルリマスター",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261208"
-    },
-    {
-      "starts_on": "2026-12-08",
-      "starts_at": "16:40",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "Blue Heron／ブルーヘロン",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261208"
-    },
-    {
       "starts_on": "2026-12-08",
       "starts_at": "18:30",
       "theater_slug": "le-cinema-shibuya-miyashita",
@@ -395,7 +76,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261208"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-08",
@@ -406,7 +87,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261208"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-08",
@@ -949,6 +630,94 @@
     },
     {
       "starts_on": "2026-12-10",
+      "starts_at": "10:20",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "あ、春 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261210"
+    },
+    {
+      "starts_on": "2026-12-10",
+      "starts_at": "10:50",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "静かな友人",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261210"
+    },
+    {
+      "starts_on": "2026-12-10",
+      "starts_at": "13:10",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261210"
+    },
+    {
+      "starts_on": "2026-12-10",
+      "starts_at": "13:45",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "静かな友人",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261210"
+    },
+    {
+      "starts_on": "2026-12-10",
+      "starts_at": "16:00",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "落下の王国 4Kデジタルリマスター",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261210"
+    },
+    {
+      "starts_on": "2026-12-10",
+      "starts_at": "16:40",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "Blue Heron／ブルーヘロン",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261210"
+    },
+    {
+      "starts_on": "2026-12-10",
+      "starts_at": "18:30",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "静かな友人",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261210"
+    },
+    {
+      "starts_on": "2026-12-10",
+      "starts_at": "19:00",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261210"
+    },
+    {
+      "starts_on": "2026-12-10",
       "starts_at": "10:30",
       "theater_slug": "image-forum",
       "theater_name": "シアター・イメージフォーラム",
@@ -1487,7 +1256,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/paHhnxAaquGELtqtzdYQfR281Kb.jpg",
       "detail_director_name": "Sophy Romvari",
       "director_biography": "Sophy Romvari (born October 20, 1990) is a Canadian film director, writer, and actress.  After attracting considerable attention online for her short film work, particularly the award-winning Still Processing (2020), Romvari won widespread critical acclaim and numerous accolades for her feature-length film debut Blue Heron (2025). A collection of Romvari's short films, including Still Processing, was released by The Criterion Collection on their streaming platform in 2022.",
-      "director_known_for": "[\"It's What Each Person Needs (2022)\", \"The Eyeslicer: Halloween Special (2018)\", \"Some Kind of Connection (2020)\", \"Remembrance of József Romvári (2020)\", \"Let Your Heart Be Light (2016)\"]",
+      "director_known_for": "[\"Remembrance of József Romvári (2020)\", \"The Eyeslicer: Halloween Special (2018)\", \"Some Kind of Connection (2020)\", \"It's What Each Person Needs (2022)\", \"Let Your Heart Be Light (2016)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1703613"
     },
     {
@@ -1502,7 +1271,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/uTeYg3RPKlGYbyvEYKq5Ht5QGch.jpg",
       "detail_director_name": "محسن مخملباف",
       "director_biography": "From Wikipedia, the free encyclopedia.\n\nMohsen Makhmalbaf (Mohsen Mäxmälbaf, born May 29, 1957) is an Iranian film director, writer, editor, and producer. During 2007 he was the president of Asian Film Academy.\n\nMakhmalbaf's films have been widely presented in international film festivals in the past ten years. The multi-award-winning director, belongs to the new wave movement of Iranian cinema. Time magazine selected Makhmalbaf's 2001 film, Kandahar, as one of top 100 films of all time. In 2006, he was a member of the Jury at the Venice film festival.\n\nMakhmalbaf left Iran in 2005 shortly after the election of Mahmoud Ahmadinejad and now lives in Paris. As of June 12, 2009, and following the events of the 2009 Iranian presidential election, Mohsen Makhmalbaf has claimed that he has been appointed the official spokesman of Mir-Hossein Moussavi's campaign abroad.\n\nDescription above from the Wikipedia article Mohsen Makhmalbaf, licensed under CC-BY-SA, full list of contributors on Wikipedia.​",
-      "director_known_for": "[\"ギャべ (1996)\", \"パンと植木鉢 (1997)\", \"سلام سینما (1995)\", \"سکس و فلسفه (2005)\", \"独裁者と小さな孫 (2014)\"]",
+      "director_known_for": "[\"パンと植木鉢 (1997)\", \"ギャべ (1996)\", \"سلام سینما (1995)\", \"独裁者と小さな孫 (2014)\", \"سکس و فلسفه (2005)\"]",
       "director_source_url": "https://www.themoviedb.org/person/120226"
     },
     {
@@ -1516,7 +1285,7 @@
       "director_name": "坂上香",
       "poster_url": "https://image.tmdb.org/t/p/w500/bHMMZuEzFWDfmicQ0KtU4hJ43wy.jpg",
       "detail_director_name": "坂上香",
-      "director_biography": "坂上 香 は、日本のドキュメンタリー映画監督。NPO法人 out of frame(アウト・オブ・フレーム）代表。一橋大学大学院社会学研究科客員准教授。青山学院大学非常勤講師。元テレビディレクター。",
+      "director_biography": null,
       "director_known_for": "[\"プリズン・サークル (2020)\", \"ライファーズ 終身刑を超えて (2004)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1231432"
     },
@@ -1547,7 +1316,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/vxvYpq92BRYlsJmSroswNoiDbnR.jpg",
       "detail_director_name": "David Borenstein",
       "director_biography": "David Borenstein is an American documentary filmmaker. Borenstein lives and works in Copenhagen.\n\nBorenstein began his career in radio broadcasting and directed his first feature film, Dream Empire, in 2016. He spent ten years in China working on the film, shooting documentaries about the fringes of Chinese society. For this work, he received several nominations and won the Golden Alexander for Best Documentary at the Thessaloniki International Film Festival. In 2025, he released the documentary Mr. Nobody Against Putin, which screened in the main competition at the Sundance Film Festival.",
-      "director_known_for": "[\"Grosse fatigue sur le Net (2024)\", \"Love Factory: The Price of Being a Social Media Star (2021)\", \"Inside the Daily Life of a Live Streaming Star in China (2021)\", \"Dream Empire (2016)\", \"Superbats (2022)\"]",
+      "director_known_for": "[\"Grosse fatigue sur le Net (2024)\", \"Love Factory: The Price of Being a Social Media Star (2021)\", \"Dream Empire (2016)\", \"Inside the Daily Life of a Live Streaming Star in China (2021)\", \"Inside China's Tech Boom (2023)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1387582"
     },
     {
@@ -1562,7 +1331,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/fiapXpPfhW3Uqjj0jMIVtaAdGRc.jpg",
       "detail_director_name": "Edwin",
       "director_biography": "Edwin (born April 24, 1978) is an Indonesian film director, screenwriter, editor, and producer who has received various international awards.\n\nHe began his career by making short films, one of which was \"Kara, Anak Sebatang Pohon\" (2005). The film became the first Indonesian short to be selected for the Directors' Fortnight at the 2005 Cannes Film Festival. His feature film debut, \"Blind Pig Who Wants to Fly\" (2008), received critical acclaim and won several awards at international festivals. The film explores the issue of discrimination against the Chinese-Indonesian community with a unique and symbolic approach.\n\nIn 2012, his film \"Postcards from the Zoo\" competed in the main competition at the Berlin International Film Festival (Berlinale), one of the world's three major and oldest film festivals. Edwin is also known for \"Posesif\" (2017), a teenage drama highlighting toxic relationships. This film won him the Best Director award at the 2017 Indonesian Film Festival (FFI).\n\nHis greatest achievement came with \"Vengeance Is Mine, All Others Pay Cash\" (2021), an adaptation of Eka Kurniawan’s novel. The film won the Golden Leopard at the 2021 Locarno International Film Festival, making Edwin the first Indonesian director to receive this prestigious award. Additionally, Edwin is an active director at Palari Films, continuously contributing to Indonesian cinema with innovative and bold works.",
-      "director_known_for": "[\"Seperti Dendam, Rindu Harus Dibayar Tuntas (2021)\", \"やがて、霞立ち込めて (2024)\", \"Kebun Binatang (2012)\", \"Menari dengan Bayangan: Evakuasi\", \"9808: Antologi 10 Tahun Reformasi Indonesia (2008)\"]",
+      "director_known_for": "[\"Seperti Dendam, Rindu Harus Dibayar Tuntas (2021)\", \"やがて、霞立ち込めて (2024)\", \"Kebun Binatang (2012)\", \"9808: Antologi 10 Tahun Reformasi Indonesia (2008)\", \"Menari dengan Bayangan: Evakuasi\"]",
       "director_source_url": "https://www.themoviedb.org/person/1290251"
     },
     {
@@ -1577,7 +1346,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/vvh06y19XBFyDVSm8CZRHlev2eR.jpg",
       "detail_director_name": "Stephanie Boyd",
       "director_biography": "Stephanie Boyd Before arriving in Peru, she lived in Nairobi, Kenya, writing journalistic articles on human rights issues in Tanzania, Somalia, Sudan, Uganda, and Kenya. In her first years in Peru, she worked as a freelance journalist, publishing in alternative sections of NOW and Salon.com magazines, and writing reports for Newsweek and the Dallas Morning News. In 2002, she joined Guarango and became interested in filmmaking, leaving her job as a journalist. Her first experience was directing the award-winning documentary \"Choropampa, The Price of Gold,\" alongside Ernesto Cabellos.",
-      "director_known_for": "[\"Choropampa, el precio del oro (2002)\", \"La mujer boa (2026)\", \"Tambogrande, sentados en una banca de oro (2006)\", \"The Devil Operation (2010)\"]",
+      "director_known_for": "[\"Choropampa, el precio del oro (2002)\", \"La mujer boa (2026)\", \"The Devil Operation (2010)\", \"Tambogrande, sentados en una banca de oro (2006)\"]",
       "director_source_url": "https://www.themoviedb.org/person/2631215"
     },
     {
@@ -1637,7 +1406,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/35LGDJy0WWukDqek4xGzFGfwOaV.jpg",
       "detail_director_name": "Shigeru Kobayashi",
       "director_biography": null,
-      "director_known_for": "[\"風の波紋 (2015)\", \"こどものそら (2000)\", \"わたしの季節 (2005)\", \"ちょっと青空 (2001)\", \"チョコラ！ (2009)\"]",
+      "director_known_for": "[\"風の波紋 (2015)\", \"わたしの季節 (2005)\", \"こどものそら (2000)\", \"チョコラ！ (2009)\", \"ちょっと青空 (2001)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1793071"
     },
     {
@@ -1649,10 +1418,10 @@
       "synopsis": null,
       "theater_synopsis": "動物と話せる少女アニカと、その能力を頼りに生計を立てる家族。\nアルゼンチンの大地を巡り、大切な存在と心でつながる──まばゆく愛しい物語。\n土ぼこりが舞い、とうもろこし畑が広がるアルゼンチンの片田舎。動物と意思疎通ができる“特別な能力”を持つアニカは、祖母ミリアムとそのパートナーのロジェとともに、古びたキャンピングカーで各地を巡っている。彼らは道ゆく先々で、アニカの能力を活かしたセラピーを行い、その報酬で生計を立てていた。アニカが心を通わせるのは、引きこもりの猫、死期の近い犬、兄弟を探すハリネズミ、そして道中で出会ったカピバラ。アニカの純粋な心が、彼女と関わる動物や人々の孤独をそっと癒していく──。そんなある日、アニカたちは事情があって離れて暮らす母親のもとを訪れる。\n第75回ベルリン国際映画祭で銀熊賞（審査員賞）の受賞を皮切りに、第73回サン・セバスチャン国際映画祭、第49回香港国際映画祭など世界各国の映画祭で称賛された映画『アニカの伝言』は、魔法のような子どもの成長と、家族のきずなを全編モノクロで綴ったロードムービー。アニカの能⼒は、本物なのか詐欺なのか──。確かなのは、動物たちと向き合うアニカの真摯な姿勢に偽りはないということだ。⽬的地なき家族の旅路は、声を持たぬ者たちの内なる思いを掬い上げ、かけがえのない存在へ“メッセージ”を紡いでいく。\n監督は、カンヌやヴェネツィアなど国際映画祭で注目を集めてきた気鋭の映像作家、イバン・フンド。即興を取り入れながら、実の家族や過去作を共にした仲間など、信頼で結ばれたキャスト・スタッフあわせて10名ほどの少数体制で撮影を行なった。劇中歌には、ペット・ショップ・ボーイズの「Always on my mind」を使用。アンドリュー・ヘイ監督作『異人たち』（2023年）でも印象的に使われたポップ・アンセムが、静謐な世界に鮮やかな瞬間を刻み込む。\n2023年12月に⾃由⾄上主義を掲げるハビエル・ミレイ政権が発足以降、極度の緊縮財政により経済不安が広がるアルゼンチンの現代社会を背景に制作された本作。映画支援の予算も大幅に削減され、厳しい状況にある国内の映画業界に対して、フンド監督は「今の社会を⽣き延びるための⼀つの⽅法を描きました。現代に＜詩的な＞映画を作ることは、⼀種の政治的抵抗になっていると思います」と語る。広大な大地から生み出される詩的なリズムと、まばゆいばかりの映像美──混沌とした時代に⽣きる人々の⼼に光を灯す＜映像詩＞が、忘れられない映像体験となって、観る者の心へと響く。\n提供：キングレコード　配給：アニモプロデュース\n後援：アルゼンチン共和国大使館、インスティトゥト・セルバンテス東京\nhttps://animoproduce.co.jp/anika-message/\n11月27日(金) 14:05／16:00／19:00\n11月28日(土) 12:05／14:00／16:50\n11月29日(日) 12:20／14:55／16:50\n11月30日(月)～12月2日(水) 12:15／16:05／19:00\n12月3日(木)  10:30／15:05／18:25\n12月4日(金)  12:15／16:05／19:00\n12月5日(土)  12:05／16:15\n12月6日(日)～8日(火),11日(金)  12:10／16:00\n12月9日(水),10日(木)  12:40／16:20\n12月12日(土)以降のスケジュールは後日発表\n一般2,000円／大学・専門学校生・シニア1,400円／会員1,300円☆\n火曜サービスデー 1,300円／1日サービスデー 1,100円\n年会費1000円（30歳未満は 500円 ）で一般料金から【700円】割引\n11月28日(土) 14:00の回上映後トークイベント\nゲスト：新谷和輝さん（ラテンアメリカ映画研究）\n© 2017 EUROSPACE All Rights Reserved.",
       "director_name": "Iván Fund",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vcOSYPea9ENWUIJIXO5nK5txeqx.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9ppibnKmhBOomcu4t0Py3lCSO07.jpg",
       "detail_director_name": "Iván Fund",
       "director_biography": "Iván Fund (1984) was born in San Cristóbal, Santa Fe, Argentina. He grew up in Crespo, Entre Ríos and in 2002, he moved to Buenos Aires to work as a director of photography. In 2005 he directed his first short film, \"Vals\", which was awarded a special mention by the Jury at the Mar del Plata International Film Festival. In 2006 he directed the short films \"Sirenas\" and \"El Baile\", and received, among other awards, the Georges Meliés Short Film Award, awarded by the Alliance Française. In 2007, he directed the short films \"Divergir\" and \"Un Punto Fijo\", as well as the short film \"Cicope\", which he directed in collaboration with Patricio Toscano and which was part of the BAFICI Official Selection. In 2008, he began collaborating with Santiago Loza. In 2009, his first feature film, \"La Risa\", was selected at the BAFICI.\n\nHis film \"The Lips\" won the Un Certain Regard Prize at the Cannes Film Festival in 2010 for Best Actress and in 2025 she directed \"The Message\", which was selected in competition at the 75th Berlin International Film Festival, where it won the Silver Bear.\n\nIn addition to directing his own projects, he is a producer, director of photography, editor and composer.",
-      "director_known_for": "[\"Piedra noche (2022)\", \"El organismo (2015)\", \"AB (2014)\", \"Los cuerpos del verano\", \"Toublanc (2017)\"]",
+      "director_known_for": "[\"Piedra noche (2022)\", \"Los cuerpos del verano\", \"AB (2014)\", \"El organismo (2015)\", \"Hoy no tuve miedo (2011)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1775501"
     },
     {
@@ -1677,7 +1446,7 @@
       "runtime_minutes": 98,
       "countries": "Japan",
       "synopsis": "2020年7月、ALS（筋萎縮性側索硬化症）を患う女性からの依頼で薬物を投与し殺害したとして、2人の医師が逮捕された。ひとり暮らしの彼女は事件当時は眼球しか動かせず、24時間の介護を必要としていた。主犯の大久保愉一は、女性が“安楽死”を望む言葉を投稿していたSNSで彼女と出会っており、事前に130万円の報酬を受け取り、初対面からわずか15分ほどで殺害を実行した。捜査により過去の殺人事件への関与も浮上するなか、メディアは大久保の過去のブログなどから、彼の生命軽視の姿勢を大々的に報じた。そして2025年、嘱託殺人罪などで懲役18年の刑が確定。救命が第一義とされるはずの医師が、なぜ一線を越えて彼女を手にかけたのか。",
-      "theater_synopsis": "©『京都ALS患者嘱託殺人事件』製作委員会\n2020年7月23日、ALS（筋萎縮性側索硬化症）を患う林優里さん（当時51歳）から依頼され薬物を投与し殺害したとして、二人の医師が逮捕された。一人暮らしの彼女は事件当時、眼球しか動かせず、痰吸引や胃ろうからの食事、排せつなど24時間介護が必要だった。主犯の大久保愉一と接触したのは、彼女が“安楽死”を望む言葉を度々投稿していたSNS。大久保らは事前に報酬として130万円を受け取り、初対面からわずか15分程度で殺害を実行した。さらに捜査で過去の殺人事件への関与も浮上。メディアは大久保の過去のブログなどから「ドクター・キリコ」への憧れや生命軽視の姿勢を大々的に報じ、〈狂った医者〉〈優生思想の殺人鬼〉と苛烈に非難。世間もまたそれに同調し責め立てた。そして25年、嘱託殺人罪などで懲役18年の刑が確定した。救命が第一義とされる医師の男は、なぜ一線を越え彼女を手にかけたのか？\n監督は、「和歌山毒物カレー事件」を検証した『マミー』(24)で自らの闇をも曝け出し鮮烈な印象を残した二村真弘。優里さんの父親、SNS上での彼女を知る元看護師や難病当事者、医療とケアの専門家たちへの取材を重ね、彼女の人生を掘り下げていく。そのなかで見えてきた制度の未熟さ。明らかになる外界から完全に遮断されるかもしれない恐怖、そして、身体が訴え続ける生への渇望。一方で二村は、大久保の半生を辿るべく、母親やかつての医師仲間を訪ねる。さらに供述分析を独自に実施し、大久保が収監される大阪拘置所へ――。\n「死にたい」、その言葉の奥にあるもの。ひとりの女性の声が受け止められない社会の空白地帯で、死の直前まで続いた二人だけのやり取り。私たちが目を背け続けている何かが、未公開のDMとそれぞれが語る“事実”から浮かび上がってくる。\n亡くなった林優里さんと逮捕された医師の大久保愉一、二人が事件直前まで交わしたダイレクトメッセージを初めて目にしたとき、私は大きな衝撃を受けた。死へ向かうメッセージの交換には、二人がまるで旅行の計画でも立てているかのような、不思議な軽やかさが漂っていた。この最期の対話は、それまでの「悲惨な被害者」と「冷酷な加害者」という単純な事件像を覆す力を持っていた。二人はなぜこの結末に辿り着いたのか。真相を解き明かしたい一心で、私は取材を重ねてきた。「死にたい」という声を覆い隠す社会は、同時に「生きたい」という訴えも無いものにする可能性を孕んでいるのではないだろうか。\n私たちは日々、テレビや新聞、雑誌などを通して数多くの事件を知るが、時間の経過とともにそれらを他人事として忘れていってしまう。今回の映画では、事件そのものだけでなく、事件の当事者となってしまった二人が、それまでにたどった時間も丁寧に見つめた。すると事件は普遍性を帯び、自分とつながる要素がいくつもあることに気づいた。自分が林優里さんだったらどうしたか。自分が大切な人から「死にたい」と言われたらどうするか。多くの人にとってそれが自分事になったとき、議論が深まっていくのだろうと思う。\nhttps://digtvmovie.jp/\nより多くのお客様に映画をお楽しみいただくために、スクリーンに字幕を表示する日本語字幕付き上映を限定日時に実施いたします。\n10月31日(土) 12:20／ 14:50／18:45\n11月1日(日)  12:30[字]／14:35／16:40\n11月2日(月),3日(火祝) 12:50[字 ※3日のみ]／14:55／18:45\n11月4日(水) 12:30／14:35／18:45\n11月5日(木),6日(金) 12:50[字 ※5日のみ]／14:55／18:45\n11月7日(土)　10:00[字]／12:00／16:20\n11月8日(日)  12:20／14:25／19:55\n11月9日(月)　12:15[字]／14:15／20:25\n11月10日(火) 12:20／14:15／18:35\n11月11日(水) 12:20[字]／14:25／18:45\n11月12日(木) 12:20[字]／14:15／18:35\n11月13日(金) 12:20／14:25／19:20\n11月14日(土),15日(日) 14:05／18:25[字※15日のみ]\n11月16日(月)～19日(木) 15:05[字※17,19日]／18:35\n11月20日(金) 15:05／18:25\n11月21日(土)～23日(月祝) 10:55[字 ※21日のみ]／14:55\n11月24日(火)～26日(木) 12:35[字 ※25日のみ]／17：00\n11月28日(土) 16:20／20:50\n11月29日(日) 16:10／20:50[字]\n11月30日(月),12月2日(水) 12:05[字 ※2日のみ]／20:55\n12月2日(火)  12:00／20:55\n12月3日(木)  12:05／20:20\n12月4日(金)  12:05／20:55\n12月5日(土),10日(木) 20:00\n12月6日(日)～8日(火),11日(金) 19:50 [字 ※7日のみ]\n12月12日(土)以降のスケジュールは後日発表\n一般2,000円／大学・専門学校生・シニア1,400円／会員1,300円☆\n火曜サービスデー 1,300円／1日サービスデー 1,100円\n年会費1000円（30歳未満は 500円 ）で一般料金から【700円】割引\n12月1日(火) 12:00の回上映後 二村真弘監督によるティーチイン\n10月31日(土)　12:20の回＆14:50の回上映後 舞台挨拶\nゲスト：二村真弘監督、石川朋子プロデューサー\n11月4日(水)　18:45の回上映後 二村真弘監督によるティーチイン\n11月10日(火)　18:35の回上映後 トークイベント\nゲスト：森達也さん（映画監督・作家）、二村真弘監督\n11月20日(金)　18:25の回上映後 二村真弘監督によるティーチイン\n© 2017 EUROSPACE All Rights Reserved.",
+      "theater_synopsis": "©『京都ALS患者嘱託殺人事件』製作委員会\n2020年7月23日、ALS（筋萎縮性側索硬化症）を患う林優里さん（当時51歳）から依頼され薬物を投与し殺害したとして、二人の医師が逮捕された。一人暮らしの彼女は事件当時、眼球しか動かせず、痰吸引や胃ろうからの食事、排せつなど24時間介護が必要だった。主犯の大久保愉一と接触したのは、彼女が“安楽死”を望む言葉を度々投稿していたSNS。大久保らは事前に報酬として130万円を受け取り、初対面からわずか15分程度で殺害を実行した。さらに捜査で過去の殺人事件への関与も浮上。メディアは大久保の過去のブログなどから「ドクター・キリコ」への憧れや生命軽視の姿勢を大々的に報じ、〈狂った医者〉〈優生思想の殺人鬼〉と苛烈に非難。世間もまたそれに同調し責め立てた。そして25年、嘱託殺人罪などで懲役18年の刑が確定した。救命が第一義とされる医師の男は、なぜ一線を越え彼女を手にかけたのか？\n監督は、「和歌山毒物カレー事件」を検証した『マミー』(24)で自らの闇をも曝け出し鮮烈な印象を残した二村真弘。優里さんの父親、SNS上での彼女を知る元看護師や難病当事者、医療とケアの専門家たちへの取材を重ね、彼女の人生を掘り下げていく。そのなかで見えてきた制度の未熟さ。明らかになる外界から完全に遮断されるかもしれない恐怖、そして、身体が訴え続ける生への渇望。一方で二村は、大久保の半生を辿るべく、母親やかつての医師仲間を訪ねる。さらに供述分析を独自に実施し、大久保が収監される大阪拘置所へ――。\n「死にたい」、その言葉の奥にあるもの。ひとりの女性の声が受け止められない社会の空白地帯で、死の直前まで続いた二人だけのやり取り。私たちが目を背け続けている何かが、未公開のDMとそれぞれが語る“事実”から浮かび上がってくる。\n亡くなった林優里さんと逮捕された医師の大久保愉一、二人が事件直前まで交わしたダイレクトメッセージを初めて目にしたとき、私は大きな衝撃を受けた。死へ向かうメッセージの交換には、二人がまるで旅行の計画でも立てているかのような、不思議な軽やかさが漂っていた。この最期の対話は、それまでの「悲惨な被害者」と「冷酷な加害者」という単純な事件像を覆す力を持っていた。二人はなぜこの結末に辿り着いたのか。真相を解き明かしたい一心で、私は取材を重ねてきた。「死にたい」という声を覆い隠す社会は、同時に「生きたい」という訴えも無いものにする可能性を孕んでいるのではないだろうか。\n私たちは日々、テレビや新聞、雑誌などを通して数多くの事件を知るが、時間の経過とともにそれらを他人事として忘れていってしまう。今回の映画では、事件そのものだけでなく、事件の当事者となってしまった二人が、それまでにたどった時間も丁寧に見つめた。すると事件は普遍性を帯び、自分とつながる要素がいくつもあることに気づいた。自分が林優里さんだったらどうしたか。自分が大切な人から「死にたい」と言われたらどうするか。多くの人にとってそれが自分事になったとき、議論が深まっていくのだろうと思う。\nhttps://digtvmovie.jp/\nより多くのお客様に映画をお楽しみいただくために、スクリーンに字幕を表示する日本語字幕付き上映を限定日時に実施いたします。\n10月31日(土) 12:20／ 14:50／18:45\n11月1日(日)  12:30[字]／14:35／16:40\n11月2日(月),3日(火祝) 12:50[字 ※3日のみ]／14:55／18:45\n11月4日(水) 12:30／14:35／18:45\n11月5日(木),6日(金) 12:50[字 ※5日のみ]／14:55／18:45\n11月7日(土)　10:00[字]／12:00／16:20\n11月8日(日)  12:20／14:25／19:55\n11月9日(月)　12:15[字]／14:15／20:25\n11月10日(火) 12:20／14:15／18:35\n11月11日(水) 12:20[字]／14:25／18:45\n11月12日(木) 12:20[字]／14:15／18:35\n11月13日(金) 12:20／14:25／19:20\n11月14日(土),15日(日) 14:05／18:25[字※15日のみ]\n11月16日(月)～19日(木) 15:05[字※17,19日]／18:35\n11月20日(金) 15:05／18:25\n11月21日(土)～23日(月祝) 10:55[字 ※21日のみ]／14:55\n11月24日(火)～26日(木) 12:35[字 ※25日のみ]／17：00\n11月28日(土) 16:20／20:50\n11月29日(日) 16:10／20:50[字]\n11月30日(月),12月2日(水) 12:05[字 ※2日のみ]／20:55\n12月2日(火)  12:00／20:55\n12月3日(木)  12:05／20:20\n12月4日(金)  12:05／20:55\n12月5日(土),10日(木) 20:00\n12月6日(日)～8日(火),11日(金) 19:50 [字 ※7日のみ]\n12月12日(土)以降のスケジュールは後日発表\n一般2,000円／大学・専門学校生・シニア1,400円／会員1,300円☆\n火曜サービスデー 1,300円／1日サービスデー 1,100円\n年会費1000円（30歳未満は 500円 ）で一般料金から【700円】割引\n12月8日(火) 19:50の回上映後 二村真弘監督によるティーチイン\n10月31日(土)　12:20の回＆14:50の回上映後 舞台挨拶\nゲスト：二村真弘監督、石川朋子プロデューサー\n11月4日(水)　18:45の回上映後 二村真弘監督によるティーチイン\n11月10日(火)　18:35の回上映後 トークイベント\nゲスト：森達也さん（映画監督・作家）、二村真弘監督\n11月20日(金)　18:25の回上映後 二村真弘監督によるティーチイン\n12月1日(火) 12:00の回上映後 二村真弘監督によるティーチイン\n© 2017 EUROSPACE All Rights Reserved.",
       "director_name": "二村真弘",
       "poster_url": "https://image.tmdb.org/t/p/w500/sQ8zvmDBuiNcPQrAwCSIf7YPlpy.jpg",
       "detail_director_name": "二村真弘",
