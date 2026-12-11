@@ -1,325 +1,6 @@
 {
-  "generated_at": "2026-12-09T23:54:07.584532+00:00",
+  "generated_at": "2026-12-11T02:19:52.494632+00:00",
   "screenings": [
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "10:20",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "あ、春 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "10:50",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "静かな友人",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "13:10",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "13:45",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "静かな友人",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "16:00",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "落下の王国 4Kデジタルリマスター",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "16:40",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "Blue Heron／ブルーヘロン",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "18:30",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "静かな友人",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "19:00",
-      "theater_slug": "le-cinema-shibuya-miyashita",
-      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
-      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "10:30",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "カンダハール KANDAHAR",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10035/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "11:00",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "コール＆レスポンス CALL & RESPONSE",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9816/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "12:15",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "NAZA ナザ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9927/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "13:55",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "プーチンの愛国教室 Mr.Nobody Against Putin",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9731/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "15:45",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "スリープ・ノー・モア 不眠工場",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10028/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "16:00",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "コール＆レスポンス CALL & RESPONSE",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9816/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "17:40",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "アマゾン、精霊が宿る川",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9988/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "19:15",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "NAZA ナザ",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9927/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "20:25",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "日本前衛派の開拓者 JAPANESE AVANT-GARDE PIONEERS",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/9956/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "20:50",
-      "theater_slug": "image-forum",
-      "theater_name": "シアター・イメージフォーラム",
-      "movie_title": "スリープ・ノー・モア 不眠工場",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://imageforum.sboticket.net/",
-      "source_url": "https://www.imageforum.co.jp/theatre/movies/10028/"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "10:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "日芸映画祭2026『アメリカとは何だったのか』",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001026"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "10:10",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "巡る世界、巡る言葉",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001021"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "12:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "日芸映画祭2026『アメリカとは何だったのか』",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001026"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "12:40",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "アニカの伝言",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001022"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "14:30",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "さよなら、私のロシア",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001010"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "14:30",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "日芸映画祭2026『アメリカとは何だったのか』",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001026"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "16:20",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "アニカの伝言",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001022"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "18:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "日芸映画祭2026『アメリカとは何だったのか』",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001026"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "18:10",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "さよなら、私のロシア",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001010"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "20:00",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "京都ALS患者嘱託殺人事件",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001011"
-    },
-    {
-      "starts_on": "2026-12-10",
-      "starts_at": "20:45",
-      "theater_slug": "eurospace",
-      "theater_name": "ユーロスペース",
-      "movie_title": "魂のきせき",
-      "feature_title": null,
-      "feature_url": null,
-      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
-      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001009"
-    },
     {
       "starts_on": "2026-12-11",
       "starts_at": "10:20",
@@ -329,7 +10,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261211"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-11",
@@ -340,7 +21,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261211"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-11",
@@ -351,7 +32,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261211"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-11",
@@ -362,7 +43,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261211"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-11",
@@ -373,7 +54,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261211"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-11",
@@ -384,7 +65,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261211"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-11",
@@ -395,7 +76,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261211"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-11",
@@ -406,7 +87,7 @@
       "feature_title": null,
       "feature_url": null,
       "ticket_url": "https://my.bunkamura.co.jp/ticket/",
-      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261211"
+      "source_url": "https://my.bunkamura.co.jp/ticket/programDetailCinema/index/5025"
     },
     {
       "starts_on": "2026-12-11",
@@ -935,6 +616,94 @@
       "feature_url": null,
       "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
       "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001011"
+    },
+    {
+      "starts_on": "2026-12-13",
+      "starts_at": "10:20",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "静かな友人",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261213"
+    },
+    {
+      "starts_on": "2026-12-13",
+      "starts_at": "10:50",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "ジュインはリンゴが嫌い",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261213"
+    },
+    {
+      "starts_on": "2026-12-13",
+      "starts_at": "13:15",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "静かな友人",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261213"
+    },
+    {
+      "starts_on": "2026-12-13",
+      "starts_at": "13:45",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "ジュインはリンゴが嫌い",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261213"
+    },
+    {
+      "starts_on": "2026-12-13",
+      "starts_at": "16:10",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261213"
+    },
+    {
+      "starts_on": "2026-12-13",
+      "starts_at": "16:40",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "ジュインはリンゴが嫌い",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261213"
+    },
+    {
+      "starts_on": "2026-12-13",
+      "starts_at": "19:00",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "静かな友人",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261213"
+    },
+    {
+      "starts_on": "2026-12-13",
+      "starts_at": "19:10",
+      "theater_slug": "le-cinema-shibuya-miyashita",
+      "theater_name": "Bunkamuraル・シネマ 渋谷宮下",
+      "movie_title": "ジュインはリンゴが嫌い",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://my.bunkamura.co.jp/ticket/",
+      "source_url": "https://my.bunkamura.co.jp/ticket/ProgramDetailCinema/calclick/20261213"
     },
     {
       "starts_on": "2026-12-13",
@@ -1927,6 +1696,127 @@
       "source_url": "https://www.imageforum.co.jp/theatre/movies/8036/"
     },
     {
+      "starts_on": "2026-12-17",
+      "starts_at": "10:15",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "魂のきせき",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001009"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "10:30",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "キセキの第九",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001013"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "12:15",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "アニカの伝言",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001022"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "12:55",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "キセキの第九",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001013"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "14:10",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "さよなら、私のロシア",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001010"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "15:30",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "ブラジル映画祭 in 東京 2026",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001033"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "16:05",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "ＮＯＦＸ：40 Years of Fuckin’ Up",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001025"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "17:35",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "ブラジル映画祭 in 東京 2026",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001033"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "18:45",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "アニカの伝言",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001022"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "20:10",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "ブラジル映画祭 in 東京 2026",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001033"
+    },
+    {
+      "starts_on": "2026-12-17",
+      "starts_at": "20:40",
+      "theater_slug": "eurospace",
+      "theater_name": "ユーロスペース",
+      "movie_title": "京都ALS患者嘱託殺人事件",
+      "feature_title": null,
+      "feature_url": null,
+      "ticket_url": "https://eurospace.cineticket.jp/theater/shibuya/schedule",
+      "source_url": "http://www.eurospace.co.jp/works/detail.php?w_id=001011"
+    },
+    {
       "starts_on": "2026-12-18",
       "starts_at": "10:45",
       "theater_slug": "image-forum",
@@ -2028,82 +1918,37 @@
   ],
   "movies": [
     {
-      "movie_title": "あ、春 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "title_original": null,
-      "release_year": null,
-      "runtime_minutes": null,
-      "countries": null,
-      "synopsis": null,
-      "theater_synopsis": null,
-      "director_name": null,
-      "poster_url": null,
-      "detail_director_name": null,
-      "director_biography": null,
-      "director_known_for": null,
-      "director_source_url": null
-    },
-    {
       "movie_title": "静かな友人",
       "title_original": "Silent Friend",
       "release_year": 2026,
       "runtime_minutes": 147,
       "countries": "France, Germany, Hungary, China, Belgium",
       "synopsis": "舞台はドイツの学園都市にある植物園。一本のイチョウの木を軸に、1908年、1972年、2020年という三つの時代の人々の人生が交錯し、自然と人間のあいだに宿る神秘的なつながりを重厚かつ独創的な映像美で描き出す。",
-      "theater_synopsis": "ご希望の上映作品、日時をご確認の上、空席状況の記号をクリックしてください。\n全席指定・定員入替制ですので、予めご了承ください。\nご観賞日の2日前～上映開始30分前までの受付です。\n◇ご購入後の作品、日時、席の変更及びキャンセル払い戻しは承れません。\n◇一部作品を除き未就学児童のご入場をご遠慮いただいております。\n◇ムビチケ以外の特別鑑賞券(前売券)、ご招待券、割引券等との併用はできません。\nあ、春 4K ＜没後25年 相米慎二 4Kレストア＞\n空席状況　◎：余裕あり　○：空席あり　△：残りわずか　×：オンライン販売終了　－：取扱い無し\n※空席状況は随時変わりますのでご了承ください。\nTOKYU BUNKAMURA,INC. All rights reserved.",
+      "theater_synopsis": "ご希望の上映作品、日時をご確認の上、空席状況の記号をクリックしてください。\n全席指定・定員入替制ですので、予めご了承ください。\nご観賞日の2日前～上映開始30分前までの受付です。\n◇ご購入後の作品、日時、席の変更及びキャンセル払い戻しは承れません。\n◇一部作品を除き未就学児童のご入場をご遠慮いただいております。\n◇ムビチケ以外の特別鑑賞券(前売券)、ご招待券、割引券等との併用はできません。\n13:45の回 ※上映後(16:00頃より)監督オンラインQ&Aイベントあり 登壇者：ユン・ガウン監督(オンライン登壇)\n東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞\n空席状況　◎：余裕あり　○：空席あり　△：残りわずか　×：オンライン販売終了　－：取扱い無し\n※空席状況は随時変わりますのでご了承ください。\nTOKYU BUNKAMURA,INC. All rights reserved.",
       "director_name": "Enyedi Ildikó",
       "poster_url": "https://image.tmdb.org/t/p/w500/hHUN0a4sswgPTmM4TogFrl3OSgR.jpg",
       "detail_director_name": "Enyedi Ildikó",
       "director_biography": "Ildikó Enyedi (born 15 November 1955) is a Hungarian film director and screenwriter. Her 2017 film On Body and Soul won the top prize at the 67th Berlin International Film Festival and went on to be nominated for a Foreign Language Academy Award. She has directed eight feature films since 1989.",
-      "director_known_for": "[\"ストーリー・オブ・マイ・ワイフ (2021)\", \"心と体と (2017)\", \"Az én XX. századom (1989)\", \"Flirt: Hipnózis (1979)\", \"Európából Európába (2004)\"]",
+      "director_known_for": "[\"ストーリー・オブ・マイ・ワイフ (2021)\", \"心と体と (2017)\", \"Az én XX. századom (1989)\", \"Vakond (1985)\", \"Simon mágus (1999)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1059880"
     },
     {
-      "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
-      "title_original": null,
-      "release_year": null,
-      "runtime_minutes": null,
-      "countries": null,
-      "synopsis": null,
-      "theater_synopsis": null,
-      "director_name": null,
-      "poster_url": null,
-      "detail_director_name": null,
-      "director_biography": null,
-      "director_known_for": null,
-      "director_source_url": null
+      "movie_title": "ジュインはリンゴが嫌い",
+      "title_original": "세계의 주인",
+      "release_year": 2025,
+      "runtime_minutes": 119,
+      "countries": "South Korea",
+      "synopsis": "快活で物怖じしない17歳の女子高生ジュインが主人公。怒りと勢いに任せて口にした言葉がきっかけで校内に騒動を巻き起こし、匿名の手紙が届き始めたことから、彼女の平穏な日常が崩れていく。",
+      "theater_synopsis": "ご希望の上映作品、日時をご確認の上、空席状況の記号をクリックしてください。\n全席指定・定員入替制ですので、予めご了承ください。\nご観賞日の2日前～上映開始30分前までの受付です。\n◇ご購入後の作品、日時、席の変更及びキャンセル払い戻しは承れません。\n◇一部作品を除き未就学児童のご入場をご遠慮いただいております。\n◇ムビチケ以外の特別鑑賞券(前売券)、ご招待券、割引券等との併用はできません。\n13:45の回 ※上映後(16:00頃より)監督オンラインQ&Aイベントあり 登壇者：ユン・ガウン監督(オンライン登壇)\n東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞\n空席状況　◎：余裕あり　○：空席あり　△：残りわずか　×：オンライン販売終了　－：取扱い無し\n※空席状況は随時変わりますのでご了承ください。\nTOKYU BUNKAMURA,INC. All rights reserved.",
+      "director_name": "윤가은",
+      "poster_url": "https://image.tmdb.org/t/p/w500/A3yTrZi1hSGTYcAEqEPXd3FO2sG.jpg",
+      "detail_director_name": "윤가은",
+      "director_biography": "Yoon Ga-eun (born February 15, 1982) is a South Korean film director and script writer. Her films explore the stories of young children and youth.",
+      "director_known_for": "[\"우리들 (2016)\", \"극장의 시간들 (2026)\", \"우리집 (2019)\", \"콩나물 (2013)\", \"당신이 영화를 그만두면 안 되는 30가지 이유 (2026)\"]",
+      "director_source_url": "https://www.themoviedb.org/person/1583324"
     },
     {
-      "movie_title": "落下の王国 4Kデジタルリマスター",
-      "title_original": null,
-      "release_year": null,
-      "runtime_minutes": null,
-      "countries": null,
-      "synopsis": null,
-      "theater_synopsis": null,
-      "director_name": null,
-      "poster_url": null,
-      "detail_director_name": null,
-      "director_biography": null,
-      "director_known_for": null,
-      "director_source_url": null
-    },
-    {
-      "movie_title": "Blue Heron／ブルーヘロン",
-      "title_original": "Blue Heron",
-      "release_year": 2026,
-      "runtime_minutes": 91,
-      "countries": "Canada, Hungary, United States",
-      "synopsis": "1990年代後半の夏、8歳の少女サーシャはハンガリー系移民の家族とともにカナダ・バンクーバー島に移り住む。豊かな自然に囲まれた土地で、サーシャは兄たちや新しい友人たちと過ごしながら、少しずつ居場所を見つけていく。ところが、一番上の兄ジェレミーは「問題行動」を繰り返し、家族は限界を迎えつつある。両親はジェレミーの問題を専門家たちに相談する中、困難な選択を迫られていた。20年後、映画監督となったサーシャは、カメラを手に家族の過去をたどり始める──。",
-      "theater_synopsis": "ご希望の上映作品、日時をご確認の上、空席状況の記号をクリックしてください。\n全席指定・定員入替制ですので、予めご了承ください。\nご観賞日の2日前～上映開始30分前までの受付です。\n◇ご購入後の作品、日時、席の変更及びキャンセル払い戻しは承れません。\n◇一部作品を除き未就学児童のご入場をご遠慮いただいております。\n◇ムビチケ以外の特別鑑賞券(前売券)、ご招待券、割引券等との併用はできません。\nあ、春 4K ＜没後25年 相米慎二 4Kレストア＞\n魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞\n東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞\n空席状況　◎：余裕あり　○：空席あり　△：残りわずか　×：オンライン販売終了　－：取扱い無し\n※空席状況は随時変わりますのでご了承ください。\nTOKYU BUNKAMURA,INC. All rights reserved.",
-      "director_name": "Sophy Romvari",
-      "poster_url": "https://image.tmdb.org/t/p/w500/paHhnxAaquGELtqtzdYQfR281Kb.jpg",
-      "detail_director_name": "Sophy Romvari",
-      "director_biography": "Sophy Romvari (born October 20, 1990) is a Canadian film director, writer, and actress.  After attracting considerable attention online for her short film work, particularly the award-winning Still Processing (2020), Romvari won widespread critical acclaim and numerous accolades for her feature-length film debut Blue Heron (2025). A collection of Romvari's short films, including Still Processing, was released by The Criterion Collection on their streaming platform in 2022.",
-      "director_known_for": "[\"It's What Each Person Needs (2022)\", \"The Eyeslicer: Halloween Special (2018)\", \"Some Kind of Connection (2020)\", \"Let Your Heart Be Light (2016)\", \"Remembrance of József Romvári (2020)\"]",
-      "director_source_url": "https://www.themoviedb.org/person/1703613"
-    },
-    {
-      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "movie_title": "あ、春 4K ＜没後25年 相米慎二 4Kレストア＞",
       "title_original": null,
       "release_year": null,
       "runtime_minutes": null,
@@ -2124,12 +1969,12 @@
       "runtime_minutes": 85,
       "countries": "Iran, France",
       "synopsis": null,
-      "theater_synopsis": "カンダハール KANDAHAR - シアター・イメージフォーラム\n上映日程：\n\t\t\t11月7日〜12月18日\nイランの巨匠 モフセン・マフマルバフ監督の代表作\n現在も混迷深める中東情勢に繋がるテーマと 映画的創造性が凝縮した傑作\n2001年9月11日のアメリカ同時多発テロ事件からその後のアフガニスタン紛争に繋がる激動の時代において、“世界で最も重要な映画” (英ガーディアン紙) として世界中で大ヒットしたのは、イランの巨匠 モフセン・マフマルバフ監督の『カンダハール』。妹を救うため、20年にわたる戦乱で荒廃した祖国・アフガニスタンに帰還した女性ジャーナリストが故郷・カンダハールへ向かう旅を、詩的イマジネーション豊かな映像で描きだし「国際社会から見捨てられた」アフガニスタンの民衆に対する無知を世界に告発した、映画史に残る傑作だ。\n2026年現在、アメリカ、イスラエルとイランの戦争は未だ燻っており、中東情勢は混迷を極めている。現在の情勢と連なる21世紀初頭に世界に衝撃を与えた『カンダハール』は、公開から四半世紀を越えて、今だからこそ観るべき傑作として蘇る。\n2001年製作／85分／イラン・フランス合作\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n「女性の休日」再上映記念トークイベントのお知らせ\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
+      "theater_synopsis": "カンダハール KANDAHAR - シアター・イメージフォーラム\n上映日程：\n\t\t\t11月7日〜12月18日\nイランの巨匠 モフセン・マフマルバフ監督の代表作\n現在も混迷深める中東情勢に繋がるテーマと 映画的創造性が凝縮した傑作\n2001年9月11日のアメリカ同時多発テロ事件からその後のアフガニスタン紛争に繋がる激動の時代において、“世界で最も重要な映画” (英ガーディアン紙) として世界中で大ヒットしたのは、イランの巨匠 モフセン・マフマルバフ監督の『カンダハール』。妹を救うため、20年にわたる戦乱で荒廃した祖国・アフガニスタンに帰還した女性ジャーナリストが故郷・カンダハールへ向かう旅を、詩的イマジネーション豊かな映像で描きだし「国際社会から見捨てられた」アフガニスタンの民衆に対する無知を世界に告発した、映画史に残る傑作だ。\n2026年現在、アメリカ、イスラエルとイランの戦争は未だ燻っており、中東情勢は混迷を極めている。現在の情勢と連なる21世紀初頭に世界に衝撃を与えた『カンダハール』は、公開から四半世紀を越えて、今だからこそ観るべき傑作として蘇る。\n2001年製作／85分／イラン・フランス合作\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「CINEMA BAND WAGON vol.2」イベントのお知らせ\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
       "director_name": "محسن مخملباف",
       "poster_url": "https://image.tmdb.org/t/p/w500/uTeYg3RPKlGYbyvEYKq5Ht5QGch.jpg",
       "detail_director_name": "محسن مخملباف",
       "director_biography": "From Wikipedia, the free encyclopedia.\n\nMohsen Makhmalbaf (Mohsen Mäxmälbaf, born May 29, 1957) is an Iranian film director, writer, editor, and producer. During 2007 he was the president of Asian Film Academy.\n\nMakhmalbaf's films have been widely presented in international film festivals in the past ten years. The multi-award-winning director, belongs to the new wave movement of Iranian cinema. Time magazine selected Makhmalbaf's 2001 film, Kandahar, as one of top 100 films of all time. In 2006, he was a member of the Jury at the Venice film festival.\n\nMakhmalbaf left Iran in 2005 shortly after the election of Mahmoud Ahmadinejad and now lives in Paris. As of June 12, 2009, and following the events of the 2009 Iranian presidential election, Mohsen Makhmalbaf has claimed that he has been appointed the official spokesman of Mir-Hossein Moussavi's campaign abroad.\n\nDescription above from the Wikipedia article Mohsen Makhmalbaf, licensed under CC-BY-SA, full list of contributors on Wikipedia.​",
-      "director_known_for": "[\"パンと植木鉢 (1997)\", \"ギャべ (1996)\", \"سکس و فلسفه (2005)\", \"سلام سینما (1995)\", \"Marghe e sua madre (2019)\"]",
+      "director_known_for": "[\"パンと植木鉢 (1997)\", \"ギャべ (1996)\", \"سلام سینما (1995)\", \"سکس و فلسفه (2005)\", \"لبخند بی پایان (2013)\"]",
       "director_source_url": "https://www.themoviedb.org/person/120226"
     },
     {
@@ -2139,7 +1984,7 @@
       "runtime_minutes": 229,
       "countries": null,
       "synopsis": "少年院3か所で行われたラップ・ワークショップ。少年たちが、自らに名前〈MC ネーム〉を与え、言葉〈リリック〉に想いを乗せていく。塀の中のラップが届けられたのは、大人たちの〈市民ラップチーム〉。対面できないもどかしさをも超えて応答し合い、ある少年院では、地域住民と直接交流し、交わることのないと思えた人生が交差していく。そしてまた別の少年院では犯罪の加害者、被害者、異なる立場の大人たちとの出会いを通してラップを生み出していく。",
-      "theater_synopsis": "コール＆レスポンス CALL & RESPONSE - シアター・イメージフォーラム\n＞コール＆レスポンス CALL & RESPONSE\nコール＆レスポンス CALL & RESPONSE\n日本初、少年院でのラップ・ワークショップとその記録\n全国に40余りある少年院。健全な育成と社会復帰を目的に矯正教育を行う施設だ。そのうちの３か所で行われたラップ・ワークショップ。アルコールや薬物、さまざまな暴力に囲まれ、痛みを痛みと感じられない環境に生まれ育った少年たちが、自らに名前〈MCネーム〉を与え、言葉〈リリック〉に想いを乗せていく。塀の中のラップが届けられたのは、多様な背景を持つ8名の大人たちの〈市民ラップチーム〉。対面できないもどかしさをも超えて応答し合い、ある少年院では、地域住民17名と直接交流し、交わることのないと思えた人生が交差していく。そしてまた別の少年院では犯罪の加害者、被害者、異なる立場の大人たちとの出会いを通してラップを生み出していく。距離や時間を横断しながら呼応〈コール&レスポンス〉する中で、少年たちの言葉、声、まなざしには変化が訪れる。そしてそれは関わる大人たちにとっても同じだった──\n誰も出会ったことのない映像──唯一無二のラップ・ワークショップとその記録\n『プリズン・サークル』(19／文化庁映画賞大賞)など、米国や日本で刑務所や受刑者を長年取材し、処罰から回復への実践を追い続ける坂上香による最新作。ワークショップは坂上と、彼女が率いるNPO団体out of frameが企画し、ラッパー、ダンサー、詩人といった仲間たちと共に立ち上げたかつてないプロジェクトだ。日本初の試みであり、実施や撮影許可にはいくつもの障壁があった。それらをひとつずつクリアしながら、言葉にならない想いを叫ぶ人、その声を掬う人──塀の中と外で生きる人々の姿をつぶさに記録し、6年の歳月を経て誕生した。これは、制度と司法のその先に確かにある、回復と変容の最前線。願わずにはいられない「君の行く道に光がありますように」。\n法的監修:加毛修／製作:out of frame／配給:東風\n(C)2026 Kaori Sakagami\n●ポストカード付き前売鑑賞券2,500円当劇場窓口にて販売中(オンラインチケット予約には使用不可、12/4までの取り扱いです)\n《当日料金》一般:2,800円／大学･専門学生:2,000円(学生証の提示が必要)／ユース(25歳以下):2,000円／シニア:(60歳以上)2,000円／会員:2,000円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:2,000円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律2,000円／毎週月曜日サービスデー:一律2,000円　※長尺の作品につき通常料金と異なります。ご了承ください。\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n「女性の休日」再上映記念トークイベントのお知らせ\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
+      "theater_synopsis": "コール＆レスポンス CALL & RESPONSE - シアター・イメージフォーラム\n＞コール＆レスポンス CALL & RESPONSE\nコール＆レスポンス CALL & RESPONSE\n日本初、少年院でのラップ・ワークショップとその記録\n全国に40余りある少年院。健全な育成と社会復帰を目的に矯正教育を行う施設だ。そのうちの３か所で行われたラップ・ワークショップ。アルコールや薬物、さまざまな暴力に囲まれ、痛みを痛みと感じられない環境に生まれ育った少年たちが、自らに名前〈MCネーム〉を与え、言葉〈リリック〉に想いを乗せていく。塀の中のラップが届けられたのは、多様な背景を持つ8名の大人たちの〈市民ラップチーム〉。対面できないもどかしさをも超えて応答し合い、ある少年院では、地域住民17名と直接交流し、交わることのないと思えた人生が交差していく。そしてまた別の少年院では犯罪の加害者、被害者、異なる立場の大人たちとの出会いを通してラップを生み出していく。距離や時間を横断しながら呼応〈コール&レスポンス〉する中で、少年たちの言葉、声、まなざしには変化が訪れる。そしてそれは関わる大人たちにとっても同じだった──\n誰も出会ったことのない映像──唯一無二のラップ・ワークショップとその記録\n『プリズン・サークル』(19／文化庁映画賞大賞)など、米国や日本で刑務所や受刑者を長年取材し、処罰から回復への実践を追い続ける坂上香による最新作。ワークショップは坂上と、彼女が率いるNPO団体out of frameが企画し、ラッパー、ダンサー、詩人といった仲間たちと共に立ち上げたかつてないプロジェクトだ。日本初の試みであり、実施や撮影許可にはいくつもの障壁があった。それらをひとつずつクリアしながら、言葉にならない想いを叫ぶ人、その声を掬う人──塀の中と外で生きる人々の姿をつぶさに記録し、6年の歳月を経て誕生した。これは、制度と司法のその先に確かにある、回復と変容の最前線。願わずにはいられない「君の行く道に光がありますように」。\n法的監修:加毛修／製作:out of frame／配給:東風\n(C)2026 Kaori Sakagami\n●ポストカード付き前売鑑賞券2,500円当劇場窓口にて販売中(オンラインチケット予約には使用不可、12/4までの取り扱いです)\n《当日料金》一般:2,800円／大学･専門学生:2,000円(学生証の提示が必要)／ユース(25歳以下):2,000円／シニア:(60歳以上)2,000円／会員:2,000円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:2,000円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律2,000円／毎週月曜日サービスデー:一律2,000円　※長尺の作品につき通常料金と異なります。ご了承ください。\n「CINEMA BAND WAGON vol.2」イベントのお知らせ\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
       "director_name": "坂上香",
       "poster_url": "https://image.tmdb.org/t/p/w500/bHMMZuEzFWDfmicQ0KtU4hJ43wy.jpg",
       "detail_director_name": "坂上香",
@@ -2154,7 +1999,7 @@
       "runtime_minutes": null,
       "countries": null,
       "synopsis": null,
-      "theater_synopsis": "NAZA ナザ - シアター・イメージフォーラム\n上映日程：\n\t\t\t10月24日〜終了未定\n『関心領域』監督ジョナサン・グレイザー製作総指揮\n『ノー・アザー・ランド 故郷は他にない』イスラエル監督チームが\nガザ民間人虐殺の真相を暴く 衝撃の告発ドキュメンタリー\n「ガザの標的1人の殺害に、500人の“NAZA＝民間人の巻き添え”が承認されていた」\nイスラエル軍関係者24名の証言が浮き彫りにする、現代の〈虐殺を可能にするシステム〉\n2023年10月7日のハマスによる襲撃をきっかけに始まったイスラエルによるガザへの攻撃で、ガザでの犠牲者は7万3千人以上にのぼる。その大半は民間人だ。イスラエル軍は表向きには「民間人の犠牲は最小限に努めている」と主張するが、実際には民間人に被害が及ぶことを組織的に承認したうえで大規模攻撃を遂行していた——。本作は、夜の暗闇の中、テルアビブのとある建物の屋上でイスラエル人ジャーナリストのユヴァル・アブラハームとラヘル・ショールがイスラエル軍の兵士や諜報員24名に極秘インタビューを行い、ガザで行われている民間人虐殺について「どのような指令を受けたのか？」「何をしたのか？」と証言を引き出していくドキュメンタリーだ。ガザ地区の監視や遠隔攻撃に直接関与した経験を持つ証言者たちは、イスラエル当局に特定されれば報復を受ける危険があるため、匿名でインタビューに応え、その声や姿形には最新技術によるデジタル処理が施されている。ひとりひとりの言葉から浮かび上がってくるのは、彼らがどのようにして何万人もの民間人の殺害に加担したのか、なぜそれができてしまったのか——その背後にある、イスラエル国家が組織的に作り上げた＜虐殺のシステム＞だ。\nタイトルの「NAZA」とは、イスラエル軍が「標的」であるハマスの構成員を攻撃する際に、犠牲になると予測する「民間人の巻き添えの数」を表す軍事用語だ。犠牲を人数ではなく「NAZA」と値を置き換えることで、彼らをひとりの人間としてではなく「数字」や「図形上の点」として認識し、実行者である兵士たちが攻撃任務を作業のように遂行できるように「システム化」していることが本作で明かされる。\n監督のふたりは、「私たちはイスラエル人の映画製作者でありジャーナリストであるという立場から、ある使命感を持ってこの映画を制作しました。それは、私たちの国イスラエルが行っている、パレスチナ民間人の大量虐殺の背後にある「システム」を検証しなければならないというものです」とその決意を語る。\n本作がヴェネチア国際映画祭で最も大きな注目と喝采を集めた作品となった初上映からわずか2日後、イスラエルのネタニヤフ首相は本作と監督たちを苛烈に非難する動画をSNSに投稿。「国家に対する反逆」だとして彼らの国籍剥奪を表明するという異例の行動に出た。さらにこの発表の後間もなく、監督の両親が住むイスラエルの家には数十人の暴徒が押し寄せるという事態にまで発展。彼らに対する脅迫はますます過激化している。それに対し、監督ふたりは「イスラエル政府による国籍剥奪の脅迫や殺害予告は、私たちの決意を変えるものではなく、映画を止めるものでもありません。連帯を示してくれた仲間たちに感謝するとともに、近いうちに世界中で『NAZA ナザ』が見られることを望んでいます」と語る。彼らの意志に応えるように、『戦場でワルツを』の監督アリ・フォルマンをはじめとするイスラエル人の映画作家たちや、『オールド・オーク』の監督ケン・ローチ、『アクト・オブ・キリング』の監督ジョシュア・オッペンハイマーら多数の映画人が監督ふたりを支持する声明を出し、連帯の輪は大きく広がっている。\n2026年製作／80分／イギリス・アメリカ合作\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n「女性の休日」再上映記念トークイベントのお知らせ\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
+      "theater_synopsis": "NAZA ナザ - シアター・イメージフォーラム\n上映日程：\n\t\t\t10月24日〜12月18日\n『関心領域』監督ジョナサン・グレイザー製作総指揮\n『ノー・アザー・ランド 故郷は他にない』イスラエル監督チームが\nガザ民間人虐殺の真相を暴く 衝撃の告発ドキュメンタリー\n「ガザの標的1人の殺害に、500人の“NAZA＝民間人の巻き添え”が承認されていた」\nイスラエル軍関係者24名の証言が浮き彫りにする、現代の〈虐殺を可能にするシステム〉\n2023年10月7日のハマスによる襲撃をきっかけに始まったイスラエルによるガザへの攻撃で、ガザでの犠牲者は7万3千人以上にのぼる。その大半は民間人だ。イスラエル軍は表向きには「民間人の犠牲は最小限に努めている」と主張するが、実際には民間人に被害が及ぶことを組織的に承認したうえで大規模攻撃を遂行していた——。本作は、夜の暗闇の中、テルアビブのとある建物の屋上でイスラエル人ジャーナリストのユヴァル・アブラハームとラヘル・ショールがイスラエル軍の兵士や諜報員24名に極秘インタビューを行い、ガザで行われている民間人虐殺について「どのような指令を受けたのか？」「何をしたのか？」と証言を引き出していくドキュメンタリーだ。ガザ地区の監視や遠隔攻撃に直接関与した経験を持つ証言者たちは、イスラエル当局に特定されれば報復を受ける危険があるため、匿名でインタビューに応え、その声や姿形には最新技術によるデジタル処理が施されている。ひとりひとりの言葉から浮かび上がってくるのは、彼らがどのようにして何万人もの民間人の殺害に加担したのか、なぜそれができてしまったのか——その背後にある、イスラエル国家が組織的に作り上げた＜虐殺のシステム＞だ。\nタイトルの「NAZA」とは、イスラエル軍が「標的」であるハマスの構成員を攻撃する際に、犠牲になると予測する「民間人の巻き添えの数」を表す軍事用語だ。犠牲を人数ではなく「NAZA」と値を置き換えることで、彼らをひとりの人間としてではなく「数字」や「図形上の点」として認識し、実行者である兵士たちが攻撃任務を作業のように遂行できるように「システム化」していることが本作で明かされる。\n監督のふたりは、「私たちはイスラエル人の映画製作者でありジャーナリストであるという立場から、ある使命感を持ってこの映画を制作しました。それは、私たちの国イスラエルが行っている、パレスチナ民間人の大量虐殺の背後にある「システム」を検証しなければならないというものです」とその決意を語る。\n本作がヴェネチア国際映画祭で最も大きな注目と喝采を集めた作品となった初上映からわずか2日後、イスラエルのネタニヤフ首相は本作と監督たちを苛烈に非難する動画をSNSに投稿。「国家に対する反逆」だとして彼らの国籍剥奪を表明するという異例の行動に出た。さらにこの発表の後間もなく、監督の両親が住むイスラエルの家には数十人の暴徒が押し寄せるという事態にまで発展。彼らに対する脅迫はますます過激化している。それに対し、監督ふたりは「イスラエル政府による国籍剥奪の脅迫や殺害予告は、私たちの決意を変えるものではなく、映画を止めるものでもありません。連帯を示してくれた仲間たちに感謝するとともに、近いうちに世界中で『NAZA ナザ』が見られることを望んでいます」と語る。彼らの意志に応えるように、『戦場でワルツを』の監督アリ・フォルマンをはじめとするイスラエル人の映画作家たちや、『オールド・オーク』の監督ケン・ローチ、『アクト・オブ・キリング』の監督ジョシュア・オッペンハイマーら多数の映画人が監督ふたりを支持する声明を出し、連帯の輪は大きく広がっている。\n2026年製作／80分／イギリス・アメリカ合作\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「CINEMA BAND WAGON vol.2」イベントのお知らせ\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
       "director_name": "José Luis Pineda",
       "poster_url": "https://image.tmdb.org/t/p/w500/wCUSOSEWdfujLYqtNE6vB0O3fmx.jpg",
       "detail_director_name": "José Luis Pineda",
@@ -2169,12 +2014,12 @@
       "runtime_minutes": 90,
       "countries": "Denmark, Czech Republic, Germany, United Kingdom",
       "synopsis": null,
-      "theater_synopsis": "プーチンの愛国教室 Mr.Nobody Against Putin - シアター・イメージフォーラム\n＞プーチンの愛国教室　Mr.Nobody Against Putin\nプーチンの愛国教室　Mr.Nobody Against Putin\n子どもたちが愛国プロパガンダに飲み込まれていく。\n僕は、その片棒を担ぐのか？――ひとりの教師が記録した、今そこにある現実。\nロシア・ウラル山脈の麓の小さな田舎町にあるカラバシュ初等・中等学校。母校でもあるここでイベント企画・撮影担当の教員として勤めるパヴェル・タランキンは、子どもたちから“頼れるお兄さん”として慕われる人気者だ。\n彼らの何気ない日常や成長の瞬間をビデオカメラに収めながら、オフィスを開放して一緒にアートやおしゃべりを楽しむ、忙しくも穏やかな日々。自由と民主主義、そして自身の職業を心から愛する彼は言う。「この仕事の魅力は、生徒を支えられること」\nしかし、2022年2月のウクライナ侵攻開始を機に、彼らの日常は一変する。\nプーチン大統領は子どもたちを＜未来の兵士＞として育てるため、戦争を賛美し参加するよう学校で教え込む「愛国教育」の導入を新たな国家方針として発令。和やかだった学校の雰囲気は、瞬く間に緊迫した「戦時中」のものへと塗り替えられていく――。\nタランキンは変容していく学校と人々の姿を約2年間かけてつぶさにカメラに収め、デンマークを拠点に活動するアメリカ人ドキュメンタリー作家デヴィッド・ボレンスタインと共同で、極秘裏に本作を制作。\n当事者視点でプロパガンダ教育を捉えた異例の映像は、世界中で大きな注目と絶賛を集め、アカデミー賞®をはじめ多数の映画賞を受賞した。\nしかし、その影響力をみたロシア当局は国内での上映禁止を決定。タランキンは国家反逆者として事実上の国外追放を言い渡されるという、徹底的な弾圧にさらされている。\n国家はどのようにして反対意見を封じ、戦争へと突き進むのか――いま世界に蔓延する現在進行形の現実を突きつける、必見のドキュメンタリーだ。\n©2025 made in copenhagen Aps, Pink Productions s.r.o.\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n「女性の休日」再上映記念トークイベントのお知らせ\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
+      "theater_synopsis": "プーチンの愛国教室 Mr.Nobody Against Putin - シアター・イメージフォーラム\n＞プーチンの愛国教室　Mr.Nobody Against Putin\nプーチンの愛国教室　Mr.Nobody Against Putin\n上映日程：\n\t\t\t10月3日〜12月18日\n子どもたちが愛国プロパガンダに飲み込まれていく。\n僕は、その片棒を担ぐのか？――ひとりの教師が記録した、今そこにある現実。\nロシア・ウラル山脈の麓の小さな田舎町にあるカラバシュ初等・中等学校。母校でもあるここでイベント企画・撮影担当の教員として勤めるパヴェル・タランキンは、子どもたちから“頼れるお兄さん”として慕われる人気者だ。\n彼らの何気ない日常や成長の瞬間をビデオカメラに収めながら、オフィスを開放して一緒にアートやおしゃべりを楽しむ、忙しくも穏やかな日々。自由と民主主義、そして自身の職業を心から愛する彼は言う。「この仕事の魅力は、生徒を支えられること」\nしかし、2022年2月のウクライナ侵攻開始を機に、彼らの日常は一変する。\nプーチン大統領は子どもたちを＜未来の兵士＞として育てるため、戦争を賛美し参加するよう学校で教え込む「愛国教育」の導入を新たな国家方針として発令。和やかだった学校の雰囲気は、瞬く間に緊迫した「戦時中」のものへと塗り替えられていく――。\nタランキンは変容していく学校と人々の姿を約2年間かけてつぶさにカメラに収め、デンマークを拠点に活動するアメリカ人ドキュメンタリー作家デヴィッド・ボレンスタインと共同で、極秘裏に本作を制作。\n当事者視点でプロパガンダ教育を捉えた異例の映像は、世界中で大きな注目と絶賛を集め、アカデミー賞®をはじめ多数の映画賞を受賞した。\nしかし、その影響力をみたロシア当局は国内での上映禁止を決定。タランキンは国家反逆者として事実上の国外追放を言い渡されるという、徹底的な弾圧にさらされている。\n国家はどのようにして反対意見を封じ、戦争へと突き進むのか――いま世界に蔓延する現在進行形の現実を突きつける、必見のドキュメンタリーだ。\n©2025 made in copenhagen Aps, Pink Productions s.r.o.\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「CINEMA BAND WAGON vol.2」イベントのお知らせ\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
       "director_name": "David Borenstein",
       "poster_url": "https://image.tmdb.org/t/p/w500/vxvYpq92BRYlsJmSroswNoiDbnR.jpg",
       "detail_director_name": "David Borenstein",
       "director_biography": "David Borenstein is an American documentary filmmaker. Borenstein lives and works in Copenhagen.\n\nBorenstein began his career in radio broadcasting and directed his first feature film, Dream Empire, in 2016. He spent ten years in China working on the film, shooting documentaries about the fringes of Chinese society. For this work, he received several nominations and won the Golden Alexander for Best Documentary at the Thessaloniki International Film Festival. In 2025, he released the documentary Mr. Nobody Against Putin, which screened in the main competition at the Sundance Film Festival.",
-      "director_known_for": "[\"Grosse fatigue sur le Net (2024)\", \"Love Factory: The Price of Being a Social Media Star (2021)\", \"Chinese Dreamland (2015)\", \"Big Dirk (2015)\", \"Inside the Daily Life of a Live Streaming Star in China (2021)\"]",
+      "director_known_for": "[\"Grosse fatigue sur le Net (2024)\", \"Superbats (2022)\", \"Love Factory: The Price of Being a Social Media Star (2021)\", \"Big Dirk (2015)\", \"Inside China's Tech Boom (2023)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1387582"
     },
     {
@@ -2184,12 +2029,12 @@
       "runtime_minutes": 96,
       "countries": "Indonesia, Japan, Singapore, Germany, France",
       "synopsis": null,
-      "theater_synopsis": "スリープ・ノー・モア 不眠工場 - シアター・イメージフォーラム\n上映日程：\n\t\t\t11月28日〜終了未定\n母の死をきっかけに、姉妹のプトゥリとイダは、母が働いていた不気味な工場へと足を踏み入れる。そこでは従業員たちが長時間労働を強いられ、眠ることさえ許されない過酷な環境で働いていた。工場主は母の死を自殺だとプトゥリに説明する。しかし信じないイダは、極度の過労で弱った母が、工場に潜む「何か」に取り憑かれたのだと考えていた。真相を確かめるため、イダは自ら眠らず働き続け、母を襲った存在を呼び寄せようとする……。\n世界の映画祭席巻！インドネシアの静かなる鬼才。『復讐は私に任せて』エドウィン監督最新作！\nカンヌ、ベルリン、ロカルノ——名だたる映画祭で注目を集めてきたインドネシアの鬼才、エドウィン。2021年には、インドネシアの人気作家エカ・クルニアワンの小説を映画化した『復讐は私に任せて」で、第74回ロカルノ国際映画祭の最高賞、金豹賞受賞。インドネシア映画として初の快挙を成し遂げた。\nプロデューサー：メイスク・タウリシア、ムハマド・ザイティ\n原題または英題：Monster Pabrik Rambut\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n「女性の休日」再上映記念トークイベントのお知らせ\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
+      "theater_synopsis": "スリープ・ノー・モア 不眠工場 - シアター・イメージフォーラム\n上映日程：\n\t\t\t11月28日〜12月18日\n母の死をきっかけに、姉妹のプトゥリとイダは、母が働いていた不気味な工場へと足を踏み入れる。そこでは従業員たちが長時間労働を強いられ、眠ることさえ許されない過酷な環境で働いていた。工場主は母の死を自殺だとプトゥリに説明する。しかし信じないイダは、極度の過労で弱った母が、工場に潜む「何か」に取り憑かれたのだと考えていた。真相を確かめるため、イダは自ら眠らず働き続け、母を襲った存在を呼び寄せようとする……。\n世界の映画祭席巻！インドネシアの静かなる鬼才。『復讐は私に任せて』エドウィン監督最新作！\nカンヌ、ベルリン、ロカルノ——名だたる映画祭で注目を集めてきたインドネシアの鬼才、エドウィン。2021年には、インドネシアの人気作家エカ・クルニアワンの小説を映画化した『復讐は私に任せて」で、第74回ロカルノ国際映画祭の最高賞、金豹賞受賞。インドネシア映画として初の快挙を成し遂げた。\nプロデューサー：メイスク・タウリシア、ムハマド・ザイティ\n原題または英題：Monster Pabrik Rambut\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「CINEMA BAND WAGON vol.2」イベントのお知らせ\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
       "director_name": "Edwin",
       "poster_url": "https://image.tmdb.org/t/p/w500/fiapXpPfhW3Uqjj0jMIVtaAdGRc.jpg",
       "detail_director_name": "Edwin",
       "director_biography": "Edwin (born April 24, 1978) is an Indonesian film director, screenwriter, editor, and producer who has received various international awards.\n\nHe began his career by making short films, one of which was \"Kara, Anak Sebatang Pohon\" (2005). The film became the first Indonesian short to be selected for the Directors' Fortnight at the 2005 Cannes Film Festival. His feature film debut, \"Blind Pig Who Wants to Fly\" (2008), received critical acclaim and won several awards at international festivals. The film explores the issue of discrimination against the Chinese-Indonesian community with a unique and symbolic approach.\n\nIn 2012, his film \"Postcards from the Zoo\" competed in the main competition at the Berlin International Film Festival (Berlinale), one of the world's three major and oldest film festivals. Edwin is also known for \"Posesif\" (2017), a teenage drama highlighting toxic relationships. This film won him the Best Director award at the 2017 Indonesian Film Festival (FFI).\n\nHis greatest achievement came with \"Vengeance Is Mine, All Others Pay Cash\" (2021), an adaptation of Eka Kurniawan’s novel. The film won the Golden Leopard at the 2021 Locarno International Film Festival, making Edwin the first Indonesian director to receive this prestigious award. Additionally, Edwin is an active director at Palari Films, continuously contributing to Indonesian cinema with innovative and bold works.",
-      "director_known_for": "[\"やがて、霞立ち込めて (2024)\", \"Seperti Dendam, Rindu Harus Dibayar Tuntas (2021)\", \"Kebun Binatang (2012)\", \"9808: Antologi 10 Tahun Reformasi Indonesia (2008)\", \"Menari dengan Bayangan: Evakuasi\"]",
+      "director_known_for": "[\"Seperti Dendam, Rindu Harus Dibayar Tuntas (2021)\", \"やがて、霞立ち込めて (2024)\", \"Menari dengan Bayangan: Evakuasi\", \"Kebun Binatang (2012)\", \"9808: Antologi 10 Tahun Reformasi Indonesia (2008)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1290251"
     },
     {
@@ -2199,12 +2044,12 @@
       "runtime_minutes": 77,
       "countries": "Canada, Peru",
       "synopsis": null,
-      "theater_synopsis": "アマゾン、精霊が宿る川 - シアター・イメージフォーラム\n上映日程：\n\t\t\t11月14日〜12月11日\nアニメーションとドキュメンタリーの融合によって描かれるアマゾンの現実\nアマゾン川上流の２大支流の一つ、マラニョン川。その流域には先住民のクカマ族の人々が暮らしていた。彼らにとって「川」は、権利を持った生きた存在であり、その権利は尊重され、保護されなければならないと考えれている。\n監督は、カナダ出身で30年以上ペルーを拠点に活動するステファニー・ボイドとペルーのクスコ出身でビジュアルアーテストであるミゲル・アラオス・カルタヘナ。手描きアニメーションによって川の底の精霊たちを私たちの目の前に浮かび上がらせた。また、出演しているクカマ族の指導者で環境活動家のマリ・ルス・カナキリ・ムラヤリ氏は、ゴールドマン環境賞を受賞している。\n川の底には、川のバランスを保つ精霊「カルアラ」の世界が広がっていた。カルアラはヘビにぶら下がり、乾燥したイワシで一服し、縞模様の帽子をかぶり、ナマズ靴を履いている。子どもたちは巨大な亀に乗って学校へ通い、フグをボール代わりにしてサッカーを楽しむ。この魅力あふれる世界は、映画の中で色彩豊かな手描きアニメーションによって描かれる。外国企業がアマゾンの豊かな資源から莫大な利益を得る一方で、先住民コミュニティには学校、医療、そして安全な飲料水といった基本的な社会基盤さえ十分に整備されていない。自然に経済的価値が付される現代社会において、アマゾンの神秘と美しさの中心へ誘い、アマゾンの新たな価値観に出会うドキュメンタリー。\n共同プロデューサー：ステファニー・ボイド、レオナルド・テヨ・イミナ、マリ・ルス・カナキリ・ムラヤリ\n撮影監督・アニメーション監督：ミゲル・アラオス・カルタヘナ\nサウンドデザイン：ホセ・バラド（『霧』）\nペルー｜2024年｜スペイン語、クカマ・クカミリア語｜78分\n後援：在日ペルー大使館、カナダ大使館、日本ペルー協会\n© Miguel Araoz Cartagena y Stephanie Boyd\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n「女性の休日」再上映記念トークイベントのお知らせ\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
+      "theater_synopsis": "アマゾン、精霊が宿る川 - シアター・イメージフォーラム\n上映日程：\n\t\t\t11月14日〜12月11日\nアニメーションとドキュメンタリーの融合によって描かれるアマゾンの現実\nアマゾン川上流の２大支流の一つ、マラニョン川。その流域には先住民のクカマ族の人々が暮らしていた。彼らにとって「川」は、権利を持った生きた存在であり、その権利は尊重され、保護されなければならないと考えれている。\n監督は、カナダ出身で30年以上ペルーを拠点に活動するステファニー・ボイドとペルーのクスコ出身でビジュアルアーテストであるミゲル・アラオス・カルタヘナ。手描きアニメーションによって川の底の精霊たちを私たちの目の前に浮かび上がらせた。また、出演しているクカマ族の指導者で環境活動家のマリ・ルス・カナキリ・ムラヤリ氏は、ゴールドマン環境賞を受賞している。\n川の底には、川のバランスを保つ精霊「カルアラ」の世界が広がっていた。カルアラはヘビにぶら下がり、乾燥したイワシで一服し、縞模様の帽子をかぶり、ナマズ靴を履いている。子どもたちは巨大な亀に乗って学校へ通い、フグをボール代わりにしてサッカーを楽しむ。この魅力あふれる世界は、映画の中で色彩豊かな手描きアニメーションによって描かれる。外国企業がアマゾンの豊かな資源から莫大な利益を得る一方で、先住民コミュニティには学校、医療、そして安全な飲料水といった基本的な社会基盤さえ十分に整備されていない。自然に経済的価値が付される現代社会において、アマゾンの神秘と美しさの中心へ誘い、アマゾンの新たな価値観に出会うドキュメンタリー。\n共同プロデューサー：ステファニー・ボイド、レオナルド・テヨ・イミナ、マリ・ルス・カナキリ・ムラヤリ\n撮影監督・アニメーション監督：ミゲル・アラオス・カルタヘナ\nサウンドデザイン：ホセ・バラド（『霧』）\nペルー｜2024年｜スペイン語、クカマ・クカミリア語｜78分\n後援：在日ペルー大使館、カナダ大使館、日本ペルー協会\n© Miguel Araoz Cartagena y Stephanie Boyd\n《当日料金》一般:1,900円／大学･専門学生:1,400円(学生証の提示が必要)／シニア:(60歳以上)1,400円／会員:1,300円(会員証の提示が必要･同伴1名まで同額割引)／障がい者割引:1,300円(手帳の提示が必要･付添いの方1名まで同額割引)\n毎月1日映画サービスデー:一律1,300円／毎週月曜日サービスデー:一律1,300円\n「CINEMA BAND WAGON vol.2」イベントのお知らせ\n「コール＆レスポンス」舞台挨拶のお知らせ\n「NAZA ナザ」オンライントークイベントのお知らせ　12/4(金)18:30の回　登壇：ジェームズ・ウィルソン氏（映画プロデューサー）\n「スリープ・ノー・モア　不眠工場」初日11/28トークイベントのお知らせ\n「NAZA ナザ」11/25(水)18:45トークイベントのお知らせ／英語字幕付き版上映回数が増えます\n「アマゾン、精霊が宿る川」トークイベントのお知らせ\n「日曜日の散歩者」初日舞台挨拶＆来場者プレゼントのお知らせ\n「NAZA ナザ」公開初日10/24(土)11:15の回に監督による質疑応答映像の上映が決定しました\n本サイトはイメージフォーラムと株式会社ダゲレオ出版のサイトです。\nCopyright © 2008 Image Forum & Daguerreo Press , Inc.\nAll Rights Reserved.",
       "director_name": "Stephanie Boyd, Miguel Araoz Cartagena",
       "poster_url": "https://image.tmdb.org/t/p/w500/vvh06y19XBFyDVSm8CZRHlev2eR.jpg",
       "detail_director_name": "Stephanie Boyd",
       "director_biography": "Stephanie Boyd Before arriving in Peru, she lived in Nairobi, Kenya, writing journalistic articles on human rights issues in Tanzania, Somalia, Sudan, Uganda, and Kenya. In her first years in Peru, she worked as a freelance journalist, publishing in alternative sections of NOW and Salon.com magazines, and writing reports for Newsweek and the Dallas Morning News. In 2002, she joined Guarango and became interested in filmmaking, leaving her job as a journalist. Her first experience was directing the award-winning documentary \"Choropampa, The Price of Gold,\" alongside Ernesto Cabellos.",
-      "director_known_for": "[\"La mujer boa (2026)\", \"Choropampa, el precio del oro (2002)\", \"Tambogrande, sentados en una banca de oro (2006)\", \"The Devil Operation (2010)\"]",
+      "director_known_for": "[\"Choropampa, el precio del oro (2002)\", \"La mujer boa (2026)\", \"Tambogrande, sentados en una banca de oro (2006)\", \"The Devil Operation (2010)\"]",
       "director_source_url": "https://www.themoviedb.org/person/2631215"
     },
     {
@@ -2238,21 +2083,6 @@
       "director_source_url": null
     },
     {
-      "movie_title": "巡る世界、巡る言葉",
-      "title_original": null,
-      "release_year": null,
-      "runtime_minutes": null,
-      "countries": null,
-      "synopsis": null,
-      "theater_synopsis": null,
-      "director_name": null,
-      "poster_url": null,
-      "detail_director_name": null,
-      "director_biography": null,
-      "director_known_for": null,
-      "director_source_url": null
-    },
-    {
       "movie_title": "魂のきせき",
       "title_original": "魂のきせき",
       "release_year": 2025,
@@ -2264,7 +2094,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/35LGDJy0WWukDqek4xGzFGfwOaV.jpg",
       "detail_director_name": "Shigeru Kobayashi",
       "director_biography": null,
-      "director_known_for": "[\"風の波紋 (2015)\", \"わたしの季節 (2005)\", \"こどものそら (2000)\", \"ちょっと青空 (2001)\", \"チョコラ！ (2009)\"]",
+      "director_known_for": "[\"風の波紋 (2015)\", \"チョコラ！ (2009)\", \"こどものそら (2000)\", \"わたしの季節 (2005)\", \"ちょっと青空 (2001)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1793071"
     },
     {
@@ -2279,7 +2109,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/9ppibnKmhBOomcu4t0Py3lCSO07.jpg",
       "detail_director_name": "Iván Fund",
       "director_biography": "Iván Fund (1984) was born in San Cristóbal, Santa Fe, Argentina. He grew up in Crespo, Entre Ríos and in 2002, he moved to Buenos Aires to work as a director of photography. In 2005 he directed his first short film, \"Vals\", which was awarded a special mention by the Jury at the Mar del Plata International Film Festival. In 2006 he directed the short films \"Sirenas\" and \"El Baile\", and received, among other awards, the Georges Meliés Short Film Award, awarded by the Alliance Française. In 2007, he directed the short films \"Divergir\" and \"Un Punto Fijo\", as well as the short film \"Cicope\", which he directed in collaboration with Patricio Toscano and which was part of the BAFICI Official Selection. In 2008, he began collaborating with Santiago Loza. In 2009, his first feature film, \"La Risa\", was selected at the BAFICI.\n\nHis film \"The Lips\" won the Un Certain Regard Prize at the Cannes Film Festival in 2010 for Best Actress and in 2025 she directed \"The Message\", which was selected in competition at the 75th Berlin International Film Festival, where it won the Silver Bear.\n\nIn addition to directing his own projects, he is a producer, director of photography, editor and composer.",
-      "director_known_for": "[\"Los cuerpos del verano\", \"El organismo (2015)\", \"Los labios (2011)\", \"Hoy no tuve miedo (2011)\", \"AB (2014)\"]",
+      "director_known_for": "[\"Los cuerpos del verano\", \"El organismo (2015)\", \"Hoy no tuve miedo (2011)\", \"Me perdí hace una semana (2012)\", \"AB (2014)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1775501"
     },
     {
@@ -2313,19 +2143,19 @@
       "director_source_url": "https://www.themoviedb.org/person/4851038"
     },
     {
-      "movie_title": "ジュインはリンゴが嫌い",
-      "title_original": "세계의 주인",
-      "release_year": 2025,
-      "runtime_minutes": 119,
-      "countries": "South Korea",
-      "synopsis": "快活で物怖じしない17歳の女子高生ジュインが主人公。怒りと勢いに任せて口にした言葉がきっかけで校内に騒動を巻き起こし、匿名の手紙が届き始めたことから、彼女の平穏な日常が崩れていく。",
-      "theater_synopsis": "ご希望の上映作品、日時をご確認の上、空席状況の記号をクリックしてください。\n全席指定・定員入替制ですので、予めご了承ください。\nご観賞日の2日前～上映開始30分前までの受付です。\n◇ご購入後の作品、日時、席の変更及びキャンセル払い戻しは承れません。\n◇一部作品を除き未就学児童のご入場をご遠慮いただいております。\n◇ムビチケ以外の特別鑑賞券(前売券)、ご招待券、割引券等との併用はできません。\nあ、春 4K ＜没後25年 相米慎二 4Kレストア＞\n空席状況　◎：余裕あり　○：空席あり　△：残りわずか　×：オンライン販売終了　－：取扱い無し\n※空席状況は随時変わりますのでご了承ください。\nTOKYU BUNKAMURA,INC. All rights reserved.",
-      "director_name": "윤가은",
-      "poster_url": "https://image.tmdb.org/t/p/w500/A3yTrZi1hSGTYcAEqEPXd3FO2sG.jpg",
-      "detail_director_name": "윤가은",
-      "director_biography": "Yoon Ga-eun (born February 15, 1982) is a South Korean film director and script writer. Her films explore the stories of young children and youth.",
-      "director_known_for": "[\"극장의 시간들 (2026)\", \"우리들 (2016)\", \"우리집 (2019)\", \"콩나물 (2013)\", \"당신이 영화를 그만두면 안 되는 30가지 이유 (2026)\"]",
-      "director_source_url": "https://www.themoviedb.org/person/1583324"
+      "movie_title": "東京上空いらっしゃいませ 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "title_original": null,
+      "release_year": null,
+      "runtime_minutes": null,
+      "countries": null,
+      "synopsis": null,
+      "theater_synopsis": null,
+      "director_name": null,
+      "poster_url": null,
+      "detail_director_name": null,
+      "director_biography": null,
+      "director_known_for": null,
+      "director_source_url": null
     },
     {
       "movie_title": "走馬灯",
@@ -2384,7 +2214,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/33nJ33aN0LmWyVmrOdkc2EepInp.jpg",
       "detail_director_name": "João Wainer",
       "director_biography": null,
-      "director_known_for": "[\"Bandida - A Número Um (2024)\", \"ラリッサ: アザー・サイド・オブ・アニッタ (2025)\", \"A Jaula (2022)\", \"Doleira: A História de Nelma Kodama (2024)\", \"Pixo (2009)\"]",
+      "director_known_for": "[\"Bandida - A Número Um (2024)\", \"ラリッサ: アザー・サイド・オブ・アニッタ (2025)\", \"A Jaula (2022)\", \"Pixo (2009)\", \"Doleira: A História de Nelma Kodama (2024)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1327760"
     },
     {
@@ -2399,8 +2229,23 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/OtXVfMpLzMijaY1u4tGT2Q82Vj.jpg",
       "detail_director_name": "James Buddy Day",
       "director_biography": "James Buddy Day is a Canadian director, writer and producer based in Calgary, Alberta. He is one of the five children of producers Larry Day and Kirstie McLellan Day.",
-      "director_known_for": "[\"The Disappearance of the Millbrook Twins (2019)\", \"Charles Manson: The Final Words (2017)\", \"Charles Manson: The Funeral (2019)\", \"Manson: The Women (2019)\", \"Catching a Serial Killer: Bruce McArthur (2021)\"]",
+      "director_known_for": "[\"The Disappearance of the Millbrook Twins (2019)\", \"Charles Manson: The Final Words (2017)\", \"Manson: The Women (2019)\", \"Charles Manson: The Funeral (2019)\", \"Casey Anthony: Her Friends Speak (2018)\"]",
       "director_source_url": "https://www.themoviedb.org/person/1960930"
+    },
+    {
+      "movie_title": "魚影の群れ 4K ＜没後25年 相米慎二 4Kレストア＞",
+      "title_original": null,
+      "release_year": null,
+      "runtime_minutes": null,
+      "countries": null,
+      "synopsis": null,
+      "theater_synopsis": null,
+      "director_name": null,
+      "poster_url": null,
+      "detail_director_name": null,
+      "director_biography": null,
+      "director_known_for": null,
+      "director_source_url": null
     }
   ]
 }
